@@ -1,0 +1,1121 @@
+/**********************************
+        TABLET - 1024px
+***********************************/
+
+@media (max-width: 1024px) {
+
+    /**********************************
+              HOME SECTION
+    ***********************************/
+
+    /* Front Page */
+
+    .front-page-home {
+        padding: 1rem;
+
+        .background-video video {
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .Nav-Bar-home {
+            ul {
+                padding: 1rem 2rem;
+                gap: 1rem;
+            }
+        }
+
+        .front-page_Text {
+            padding: 6rem 2rem;
+        }
+
+        button {
+            margin-left: 2rem;
+        }
+    }
+
+
+    /* History */
+
+    .History {
+        padding: 2rem;
+
+        .History-Direction {
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .History-Left {
+            padding: 1rem;
+
+            img {
+                width: 15rem;
+                height: auto;
+            }
+        }
+
+        .History-Right {
+            padding: 1rem;
+
+            p {
+                letter-spacing: 0;
+            }
+        }
+    }
+
+
+    /* Dining Room */
+
+    .DinigRoom {
+        padding: 2rem;
+
+        .DinigRoom-Direction {
+            gap: 2rem;
+            flex-direction: column;
+
+            .DinigRoom-Left {
+                padding: 1rem;
+
+                p {
+                    max-width: 100%;
+                }
+            }
+
+            .DinigRoom-Right {
+                .Principal-Picture {
+                    width: 100%;
+                    height: auto;
+                }
+
+                .Three-Pictures-Extra {
+                    gap: 1rem;
+                    padding: 1rem 0;
+
+                    img {
+                        width: 31%;
+                    }
+                }
+            }
+        }
+    }
+
+
+    /* Our Philosophy */
+
+    .Our-Phylosofy {
+        padding: 2rem;
+
+        .All-Phylosofy {
+            gap: 2rem;
+
+            .Text-Phylosophy {
+                padding: 0;
+            }
+
+            .Phylosofy-Explication {
+                gap: 1.5rem;
+            }
+        }
+    }
+
+
+    /* Awards */
+
+    .Awards {
+        padding: 2rem;
+
+        .Introduction-Awards {
+            gap: 2rem;
+
+            button {
+                margin-right: 0;
+            }
+        }
+
+        .Awars-Details {
+            padding: 3rem 0;
+            gap: 1rem;
+
+            .info-Details {
+                img {
+                    width: 7rem;
+                    height: auto;
+                }
+
+                h2 {
+                    font-size: 1.5rem;
+                }
+
+                p {
+                    font-size: .9rem;
+                }
+            }
+        }
+
+        .Awars-Numbers {
+            padding-top: 2rem;
+        }
+    }
+
+
+    /* Comments */
+
+    .Comments {
+        padding: 2rem;
+
+        p {
+            padding: 1rem 0;
+        }
+
+        .carousel {
+            position: relative;
+            right: auto;
+            top: auto;
+            margin: 2rem auto;
+            padding: 0 2rem;
+            gap: 2rem;
+
+            .viewport {
+                width: 520px;
+            }
+
+            .card {
+                width: 250px;
+            }
+        }
+    }
+
+
+    /* Slider: desplazamiento para tablet */
+
+    #s1:checked ~ .viewport .slider {
+        transform: translateX(0);
+    }
+
+    #s2:checked ~ .viewport .slider {
+        transform: translateX(-270px);
+    }
+
+    #s3:checked ~ .viewport .slider {
+        transform: translateX(-540px);
+    }
+
+
+    /**********************************
+              TEAM SECTION
+    ***********************************/
+
+    /* Front Page */
+
+    .front-page-Team {
+        padding: 1rem;
+
+        .Nav-Bar-Team {
+            ul {
+                padding: 1rem 2rem;
+                gap: 1rem;
+            }
+        }
+
+        .front-page_Text-Team {
+            padding: 15rem 2rem;
+
+            h1 {
+                font-size: 4rem;
+            }
+        }
+    }
+
+
+    /* Our Cookers */
+
+    .Our-Cookers {
+        padding: 2rem;
+
+        .Paragrap-Line {
+            padding-bottom: 3rem;
+
+            &::after {
+                flex: 1;
+            }
+        }
+
+        .Cookers-Presentation {
+            gap: 1rem;
+
+            .Chef {
+                width: 30%;
+
+                .Chef-img {
+                    width: 100%;
+                    height: auto;
+                }
+
+                .Chef-description {
+                    h4 {
+                        font-size: 1.7rem;
+                    }
+
+                    .Chef-rol {
+                        font-size: 1rem;
+                    }
+                }
+            }
+        }
+    }
+
+
+    /* Team Work */
+
+    .Team-Work {
+        padding: 2rem;
+
+        .TeamWork-Direction {
+            gap: 2rem;
+
+            .TeamWork-Left {
+                img {
+                    width: 18rem;
+                    height: 15rem;
+                }
+            }
+
+            .TeamWork-Right {
+                p {
+                    font-size: 1rem;
+                }
+
+                img {
+                    width: 100%;
+                    max-width: 20rem;
+                    height: auto;
+                }
+            }
+        }
+
+        .team-values {
+            padding-top: 3rem;
+            gap: 1rem;
+
+            .horizontal-line {
+                width: 5rem;
+            }
+        }
+    }
+
+
+    /* More Staff */
+
+    .MoreStaff {
+        padding: 2rem;
+
+        .Info_Staff {
+            gap: 3rem;
+
+            .Sommelier,
+            .HouseKeeping {
+                padding-right: 0;
+            }
+
+            .Service {
+                padding-left: 0;
+            }
+
+            img {
+                width: 10rem;
+                height: 10rem;
+                object-fit: cover;
+                border-radius: 50%;
+            }
+        }
+    }
+
+
+    /**********************************
+              MENU SECTION
+    ***********************************/
+
+    /* Front Page */
+
+    .front-page-Menu {
+
+        .Nav-Bar-Menu {
+            ul {
+                padding: 1rem 2rem;
+                gap: 1rem;
+            }
+        }
+
+        .front-page_Text_Menu {
+            padding: 8rem 2rem;
+            gap: 2rem;
+
+            h1 {
+                font-size: 4rem;
+                padding-right: 2rem;
+                margin-right: 0;
+            }
+
+            p {
+                padding-right: 1rem;
+                margin-right: 0;
+            }
+
+            button {
+                margin-right: 1rem;
+                padding: 1rem;
+            }
+        }
+    }
+
+
+    /* Tasting Menus */
+
+    .Our-Tasting-Menus {
+        padding: 2rem;
+
+        .Menu {
+            flex-wrap: wrap;
+            gap: 2rem;
+
+            .First-Menu,
+            .Second-Menu {
+                max-width: 100%;
+            }
+        }
+    }
+
+
+    /* Dishes Gallery */
+
+    .Dishes-Gallery {
+        padding: 2rem;
+
+        .Gallery-Text {
+            text-align: center;
+        }
+    }
+
+
+    /* Wines */
+
+    .Wines-Section {
+        padding: 2rem;
+
+        .Wines-Direction {
+            gap: 2rem;
+            flex-direction: column;
+            align-items: center;
+
+            .Wines-Left {
+                img {
+                    width: 100%;
+                    max-width: 35rem;
+                    height: 20rem;
+                    object-fit: cover;
+                }
+            }
+
+            .Wines-Right {
+                .Wines-header {
+                    h1 {
+                        font-size: 3.5rem;
+                    }
+                }
+
+                .wine-bottles {
+                    .wine {
+                        padding: 1rem;
+                        gap: 1rem;
+
+                        .wine-description {
+                            p {
+                                font-size: 1rem;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+
+    /**********************************
+             CONTACT SECTION
+    ***********************************/
+
+    .Contact-Section {
+        padding: 2rem;
+
+        .Nav-Bar-Contact {
+            ul {
+                padding: 1rem 2rem;
+                gap: 1rem;
+            }
+        }
+
+        .div-frontpage-contact {
+            gap: 2rem;
+
+            .contact-dates {
+                h1 {
+                    font-size: 3rem;
+                }
+
+                p {
+                    font-size: 1rem;
+                }
+
+                .svg {
+                    padding-top: 1rem;
+
+                    img {
+                        width: 2rem;
+                        height: 2rem;
+                    }
+                }
+            }
+
+            .Contact-Picture {
+                img {
+                    width: 20rem;
+                    max-width: 100%;
+                    height: auto;
+                }
+            }
+        }
+    }
+
+    .Contact-Map {
+        width: 100%;
+    }
+
+
+    /**********************************
+                  FOOTER
+    ***********************************/
+
+    .Footer {
+        padding: 2rem;
+
+        .Footer-content {
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+    }
+}
+/**********************************
+          MOBILE - 640px
+***********************************/
+
+@media (max-width: 640px) {
+
+    /**********************************
+              HOME SECTION
+    ***********************************/
+
+    /* Front Page */
+
+    .front-page-home {
+        padding: 1rem;
+
+        .Nav-Bar-home {
+            ul {
+                padding: 1rem 0;
+                gap: .7rem;
+                flex-wrap: wrap;
+            }
+
+            li {
+                font-size: 1rem;
+            }
+        }
+
+        .front-page_Text {
+            padding: 8rem 1rem;
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            p {
+                font-size: 1rem;
+            }
+        }
+
+        button {
+            margin-left: 1rem;
+            padding: 1rem;
+        }
+    }
+
+
+    /* History */
+
+    .History {
+        padding: 2rem 1rem;
+
+        .history-header {
+            h1, h2 {
+                font-size: 1rem;
+            }
+        }
+
+        .History-Direction {
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .History-Left {
+            align-items: center;
+
+            img {
+                width: 12rem;
+            }
+        }
+
+        .History-Right {
+            padding: 0;
+
+            p {
+                font-size: .9rem;
+                line-height: 1.5;
+            }
+        }
+    }
+
+
+    /* Dining Room */
+
+    .DinigRoom {
+        padding: 2rem 1rem;
+
+        .DinigRoom-Direction {
+
+            .DinigRoom-Left {
+                padding: 0;
+
+                h1 {
+                    font-size: 2.5rem;
+                }
+
+                p {
+                    font-size: .9rem;
+                    letter-spacing: 0;
+                }
+
+                .Exceptional-Cuisine,
+                .An-Elegant-Setting,
+                .A-Grand-Aquarium {
+                    margin: 1rem 0;
+                    padding: 0;
+                }
+            }
+
+            .DinigRoom-Right {
+                .Three-Pictures-Extra {
+                    gap: .5rem;
+                }
+            }
+        }
+    }
+
+
+    /* Our Philosophy */
+
+    .Our-Phylosofy {
+        padding: 2rem 1rem;
+        background-size: contain;
+        background-position: bottom left;
+        background-color: var(--beige);
+
+        .philosophy-header {
+            p {
+                font-size: 2rem;
+            }
+
+            .Line-philosophy {
+                width: 5rem;
+            }
+
+            .philosophy-star {
+                width: 2rem;
+            }
+        }
+
+        .All-Phylosofy {
+            flex-direction: column;
+            gap: 2rem;
+            padding-top: 2rem;
+
+            .Text-Phylosophy {
+                h1 {
+                    font-size: 2rem;
+                }
+            }
+
+            .Phylosofy-Explication {
+                padding-bottom: 12rem;
+
+                .Our-Details {
+                    img {
+                        width: 2.5rem;
+                        height: 2.5rem;
+                    }
+
+                    .Vertical-Line {
+                        height: 7rem;
+                    }
+                }
+            }
+        }
+    }
+
+
+    /* Awards */
+
+    .Awards {
+        padding: 2rem 1rem;
+
+        .Introduction-Awards {
+            flex-direction: column;
+            text-align: center;
+
+            .Text-Introduction {
+                h1 {
+                    font-size: 3rem;
+                }
+
+                span {
+                    font-size: 1.5rem;
+                }
+            }
+        }
+
+        .Awars-Details {
+            flex-direction: column;
+            gap: 2rem;
+
+            .Horizontal-Line {
+                display: none;
+            }
+
+            .info-Details {
+                h2 {
+                    font-size: 1.5rem;
+                }
+            }
+        }
+
+        .Awars-Numbers {
+            gap: .5rem;
+
+            .info-numbers {
+                h2 {
+                    font-size: 2rem;
+                }
+
+                p {
+                    font-size: .7rem;
+                }
+            }
+
+            img {
+                width: 1rem;
+            }
+        }
+    }
+
+
+    /* Comments */
+
+    .Comments {
+        padding: 2rem 1rem;
+
+        h1 {
+            text-align: center;
+        }
+
+        p {
+            font-size: .9rem;
+        }
+
+        .carousel {
+            padding: 0 2rem;
+
+            .viewport {
+                width: 250px;
+            }
+
+            .card {
+                width: 250px;
+            }
+        }
+    }
+
+
+    /* Slider: desplazamiento para móvil */
+
+    #s1:checked ~ .viewport .slider {
+        transform: translateX(0);
+    }
+
+    #s2:checked ~ .viewport .slider {
+        transform: translateX(-270px);
+    }
+
+    #s3:checked ~ .viewport .slider {
+        transform: translateX(-540px);
+    }
+
+
+    /**********************************
+              TEAM SECTION
+    ***********************************/
+
+    /* Front Page */
+
+    .front-page-Team {
+
+        .Nav-Bar-Team {
+            ul {
+                padding: 1rem 0;
+                gap: .7rem;
+                flex-wrap: wrap;
+            }
+
+            li {
+                font-size: 1rem;
+            }
+        }
+
+        .front-page_Text-Team {
+            padding: 12rem 1rem;
+
+            h1 {
+                font-size: 3rem;
+            }
+        }
+    }
+
+
+    /* Our Cookers */
+
+    .Our-Cookers {
+        padding: 2rem 1rem;
+
+        .Paragrap-Line {
+            padding-bottom: 2rem;
+        }
+
+        .Cookers-Presentation {
+            flex-direction: column;
+            align-items: center;
+            gap: 3rem;
+
+            .Chef {
+                width: 100%;
+                max-width: 17rem;
+
+                .Chef-img {
+                    width: 100%;
+                    height: auto;
+                }
+            }
+        }
+    }
+
+
+    /* Team Work */
+
+    .Team-Work {
+        padding: 2rem 1rem;
+
+        .Title-TeamWork {
+            font-size: 2.5rem;
+        }
+
+        .TeamWork-Direction {
+            flex-direction: column;
+
+            .TeamWork-Left {
+                img {
+                    width: 100%;
+                    max-width: 22rem;
+                    height: auto;
+                }
+            }
+
+            .TeamWork-Right {
+                p {
+                    text-align: center;
+                }
+
+                img {
+                    width: 18rem;
+                }
+            }
+        }
+
+        .team-values {
+            flex-direction: column;
+            gap: 1.5rem;
+
+            .horizontal-line {
+                display: none;
+            }
+        }
+    }
+
+
+    /* More Staff */
+
+    .MoreStaff {
+        padding: 2rem 1rem;
+
+        h1 {
+            font-size: 2rem;
+        }
+
+        .Info_Staff {
+
+            .Sommelier,
+            .Service,
+            .HouseKeeping {
+                flex-direction: column-reverse;
+                align-items: center;
+                padding: 0;
+                gap: 1rem;
+
+                .Text-presentation {
+                    margin: 0;
+
+                    h2, span, p {
+                        text-align: center;
+                    }
+
+                    p {
+                        font-size: .9rem;
+                        line-height: 1.5;
+                    }
+                }
+            }
+
+            img {
+                width: 9rem;
+                height: 9rem;
+            }
+        }
+    }
+
+
+    /**********************************
+              MENU SECTION
+    ***********************************/
+
+    /* Front Page */
+
+    .front-page-Menu {
+
+        .Nav-Bar-Menu {
+            ul {
+                padding: 1rem 0;
+                gap: .7rem;
+                flex-wrap: wrap;
+            }
+
+            li {
+                font-size: 1rem;
+            }
+        }
+
+        .front-page_Text_Menu {
+            padding: 5rem 1rem;
+            align-items: center;
+            text-align: center;
+
+            h1 {
+                font-size: 3rem;
+                padding-right: 0;
+            }
+
+            p {
+                padding-right: 0;
+            }
+
+            button {
+                margin-right: 0;
+            }
+        }
+    }
+
+
+    /* Tasting Menus */
+
+    .Our-Tasting-Menus {
+        padding: 2rem 1rem;
+
+        .Menu-Introduction-h1 {
+            font-size: 2.5rem;
+        }
+
+        .Menu {
+            flex-direction: column;
+            align-items: center;
+
+            .First-Menu,
+            .Second-Menu {
+                width: 100%;
+                padding: 6rem 2rem;
+
+                h1 {
+                    position: static;
+                    text-align: center;
+                }
+
+                h2 {
+                    font-size: 1.2rem;
+                }
+
+                p {
+                    font-size: .9rem;
+                }
+            }
+        }
+    }
+
+
+    /* Dishes Gallery */
+
+    .Dishes-Gallery {
+        padding: 2rem 1rem;
+
+        .Gallery-Text {
+            h1 {
+                font-size: 2rem;
+            }
+
+            p {
+                font-size: .9rem;
+            }
+        }
+    }
+
+
+    /* Wines */
+
+    .Wines-Section {
+        padding: 2rem 1rem;
+
+        .Wines-Direction {
+
+            .Wines-Left {
+                img {
+                    height: auto;
+                }
+            }
+
+            .Wines-Right {
+                .Wines-header {
+                    h1 {
+                        font-size: 3rem;
+                    }
+
+                    .First-Paragrapf-Wines {
+                        font-size: 1.5rem;
+                    }
+                }
+
+                .wine-bottles {
+                    .wine {
+                        align-items: center;
+
+                        .wine-img {
+                            img {
+                                width: 3rem;
+                                height: 10rem;
+                                object-fit: contain;
+                            }
+                        }
+
+                        .wine-description {
+                            p {
+                                font-size: .9rem;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+
+    /**********************************
+             CONTACT SECTION
+    ***********************************/
+
+    .Contact-Section {
+        padding: 2rem 1rem;
+
+        .Nav-Bar-Contact {
+            ul {
+                padding: 1rem 0;
+                gap: .7rem;
+                flex-wrap: wrap;
+            }
+
+            li {
+                font-size: 1rem;
+            }
+        }
+
+        .div-frontpage-contact {
+            flex-direction: column;
+            gap: 2rem;
+
+            .contact-dates {
+                h1 {
+                    font-size: 2.5rem;
+                }
+
+                p {
+                    font-size: 1rem;
+                }
+            }
+
+            .Contact-Picture {
+                img {
+                    width: 100%;
+                    height: auto;
+                }
+            }
+        }
+    }
+
+    .Contact-Map {
+        width: 100%;
+        height: 20rem;
+    }
+
+
+    /**********************************
+                  FOOTER
+    ***********************************/
+
+    .Footer {
+        padding: 2rem 1rem;
+
+        .Footer-content {
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 2rem;
+
+            .General-info {
+                .svg-text {
+                    gap: 1rem;
+                }
+            }
+        }
+    }
+}

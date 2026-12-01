@@ -23,7 +23,10 @@
    padding: 0;
    box-sizing: border-box;
 }
-/*-----------------------------Home Section----------------------------*/
+/**********************************
+      HOME SECTION
+
+***********************************/
 
 /*Front-page section*/
 .front-page-home{
@@ -181,7 +184,7 @@
       display:flex;
       justify-content: center;
       align-items: center;
-      gap: 25rem;
+      gap: 8rem;
       
 
       .DinigRoom-Left{
@@ -191,7 +194,7 @@
          color: var(--white);
          font-family: var(--font-italianno);
          max-width: 18rem;
-         font-size: 50;
+         font-size: 50px;
         }
 
         p{
@@ -199,6 +202,7 @@
          font-family: var(--font-playfair);
          max-width: 30rem;
          letter-spacing: .1rem;
+         line-height: 1.5;
         }
 
         
@@ -215,7 +219,8 @@
 
         .An-Elegant-Setting{
            display: flex;
-         margin: 1rem;
+           margin: 1rem;
+           padding: 1rem;
 
          img{
           width: 3rem;
@@ -227,6 +232,7 @@
         .A-Grand-Aquarium{
            display: flex;
          margin: 1rem;
+         padding: 1rem;
 
          img{
           width: 3rem;
@@ -249,9 +255,10 @@
            display: flex;
            gap: 1.5rem;
            padding: 1rem;
+           
           img{
             justify-content: space-between;
-            width: 11.9rem;
+            width: 12.3rem;
             border-radius: 20px;
             border: 1px solid var(--flesh_pink);
           }
@@ -266,7 +273,7 @@
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    min-height: 80vh;
+    min-height: 100vh;
     padding: 3rem 4rem;
 
 
@@ -294,93 +301,64 @@
     .All-Phylosofy{
       display: flex;
       justify-content: space-evenly;
-      gap: 10rem;
+      gap: 5rem;
 
     .Text-Phylosophy{
       padding: 1rem;
       h1{
       font-family: var(--font-italianno);
       font-size: 32;
+      padding-bottom: 1rem;
+      color: var(--DarkBlue);
       }
 
       p{
         max-width: 30rem;
         padding: .1rem;
         font-family: var(--font-playfair);
-        font-size: 16;
+        font-size: 1rem;
+        line-height: 1.5;
       }
     }
 
     .Phylosofy-Explication{
       display: flex;
       flex-direction: column;
-      align-items: right;
-      gap: 1rem;
-      .Our-Mision {
+      align-items: flex-start;
+      gap: 2rem;
+      .Our-Details {
        display: flex; 
+       align-items: center;
+
+       .Vertical-Line{
+        height: 8rem;
+        
+       }
        img{
-          width: 2rem;
-          height: 2rem;
+          width: 4rem;
+          height: 4rem;
        }
 
-       .Our-Mision-Text{
+       .Our-Details-Text{
         h3{
          font-family: var(--font-playfair);
          letter-spacing: .1rem;
+         color: var(--DarkBlue);
+         padding-bottom: .5rem;
         }
 
         p{
           font-family: var(--font-playfair);
           max-width: 20rem;
+          line-height: 1.5;
         }
        }
 
 
       }
 
-      .Our-Cuisine{
-        display: flex;
+      
 
-        img{
-          width: 2rem;
-          height: 2rem;
-       }
-
-       .Our-Cuisine-Text{
-        h3{
-         font-family: var(--font-playfair);
-         letter-spacing: .1rem;
-        }
-
-        p{
-          font-family: var(--font-playfair);
-          max-width: 20rem;
-        }
-       }
-
-
-      }
-
-      .Our-Philosophy{
-         display: flex;
-         
-         img{
-          width: 2rem;
-          height: 2rem;
-       }
-
-       .Our-Philosophy-Text{
-        h3{
-         font-family: var(--font-playfair);
-         letter-spacing: .1rem;
-        }
-
-        p{
-          font-family: var(--font-playfair);
-          max-width: 20rem;
-        }
-       }
-      }
 
     }
 
@@ -390,10 +368,129 @@
   }
  
 
-  /*nadaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa*/
-  .Susmuesrtos{
+  /*SubSection Awards*/
+  .Awards{
     background-color: var(--DarkBlue);
+    padding: 2rem 4rem;
     min-height: 100vh;
+    position: relative;
+
+    .Introduction-Awards{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 3rem;
+
+     .Text-Introduction{
+      display: flex;
+      flex-direction: column;
+        h1{
+       font-family: var(--font-italianno);
+       color: var(--flesh_pink);
+       border-bottom: 1px solid var(--beige);
+       padding-top: 1rem;
+       font-size: 4rem;
+      }
+
+      span{
+       color: var(--beige);
+       font-family: var(--font-italiana);
+       font-size: 2rem;
+      }
+
+      p{
+        color: var(--beige);
+       font-family: var(--font-playfair);
+       padding-top: .7rem;
+       font-size: 1rem;
+       max-width: 65ch;
+       line-height: 1.5;
+      }
+     }
+
+      button{
+        background-color: transparent;
+        color: var(--beige);
+        border: 1px solid var(--Pink);
+        font-family: var(--font-italianno);
+        font-size: 2rem;
+        padding: 1rem 2rem;
+        position: absolute;
+        top: 10rem;
+        right: 19rem;
+      }
+    }
+
+    .Awars-Details{
+      display: flex;
+      justify-content: space-evenly;
+      align-items: center;
+      padding: 3rem 0;
+      gap: 2rem;
+
+      .Horizontal-Line{
+        height: 13rem;
+      }
+
+      .info-Details{
+        display: flex;
+        flex-direction: column;  
+        align-items: center;
+        text-align: center;
+        gap: 1rem;
+
+        img{
+          width: 10rem;
+          height: 6rem;
+          object-fit: cover;
+        }
+
+        h2{
+          font-family: var(--font-italianna);
+          color: var(--beige);
+          font-size: 1.8rem;
+        }
+
+        p{
+          font-family: var(--font-playfair);
+          color: var(--white);
+          max-width: 40ch;
+          line-height: 1.5;
+        }
+      }
+    }
+
+    .Awars-Numbers{
+      display: flex;
+     justify-content: center;
+     gap:7rem;
+    align-items: center;
+    padding-top: 4rem;
+    
+
+    .info-numbers{
+      text-align: center;
+    }
+
+      h2{
+         font-family: var(--font-italiana);
+         color: var(--flesh_pink);
+         font-size: 3.5rem;
+      }
+
+      p{
+        font-family: var(--font-playfair);
+         color: var(--beige);
+         text-transform: uppercase;
+         letter-spacing: .1rem;
+      }
+
+      img{
+        height: 3rem;
+        width: 2rem;
+      }
+    }
+
   }
 
 
@@ -426,8 +523,8 @@
       position: absolute;
       padding: 0 4rem;
       width: fit-content;
-      right: 30rem;
-      top: 15rem;
+      right: 40rem;
+      top: 20rem;
       
 
         /* Ocultamos los radios */
@@ -437,7 +534,7 @@
 
         /* Ventana del slider */
         .viewport {
-            width: 640px;
+            width: 790px;
             overflow: hidden;
         }
 
@@ -453,12 +550,14 @@
         .card {
           display: flex;
           flex-direction: column;
-            width: 200px;
+            width: 250px;
             flex-shrink: 0;
             border: 2px solid var(--black);
             max-width: 50ch;
             line-height: 1.2rem;
             padding: 1.5rem;
+            flex-shrink: 0;
+          
 
             h3{
               font-family: var(--font-italiana);
@@ -520,11 +619,11 @@
 }
 
 #s2:checked ~ .viewport .slider {
-    transform: translateX(-320px);
+    transform: translateX(-270px);
 }
 
 #s3:checked ~ .viewport .slider {
-    transform: translateX(-640px);
+    transform: translateX(-540px);
 }
 
 /* Controlamos qué flechas aparecen */
@@ -558,6 +657,7 @@
     justify-content: space-evenly;
 
     .All-RIGHTS-RESERVE{
+      padding-top: .9rem;
         h1{
         font-family: var(--font-italiana);
         color: var(--white);
@@ -570,6 +670,12 @@
     }
 
     .Footer-Nav-Bar{
+      ul{
+        display: flex;
+        flex-direction: column;
+        gap: .6rem;
+        font-size: .9rem;
+      }
       li{
         list-style: none;
       }
@@ -582,6 +688,7 @@
     .General-info{
        display: flex;
        flex-direction: column;
+       gap: .7rem;
       .svg-text{
        display: flex;
        gap: 2rem;
@@ -591,8 +698,9 @@
       }
 
       .email{
-        width: 3.7rem;
-        height: 3rem;
+        width: 2rem;
+        height: 2rem;
+        object-fit: cover;
       }
     }
 
@@ -616,15 +724,10 @@
 }
 
 
+/**********************************
+      TEAM SECTION
 
-
-
-
-
-
-
-
- /*-----------------------------Team Section------------------------------------------------*/
+***********************************/
    /*Subsection Front-Page*/
  .front-page-Team{
   background-image: url("Imagenes/Team_Fondo.png");
@@ -720,7 +823,8 @@
         width: 20rem;
         height: 30rem;
         border-radius: 10px;
-        border: 3px solid var(--Pink) ;
+        border: 1px solid var(--Pink) ;
+        object-fit: cover;
        }
        
        
@@ -729,12 +833,14 @@
         display: flex;
         flex-direction: column;
         text-align: center;
+        align-items: center;
         gap: .5rem;
         h4{
         color: var(--DarkBlue);
         font-weight: bold;
         font-family: var(--font-italianno);
         font-size: 2rem;
+        padding-top: .5rem;
         }
 
         .Chef-rol{
@@ -748,13 +854,30 @@
           color: var(--DarkBlue);
         font-family: var(--font-playfair);
         font-size: .8rem;
+        max-width: 30ch;
+        line-height: 1.5;
         }
           
-         
-         .Star{
+         .Star-separator{
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          align-items: center;
+          width: 100%;
+          gap: 1rem;
+        .Star{
          width: 3rem;
          height: 3rem;
+       } 
+       
+       &::before, &::after{
+        content: "";
+        flex: 1;
+        height: .11rem;
+        background-color: var(--Pink);
        }
+         }
+         
 
        .Personal-Caracteristic{
           color: var(--DarkBlue);
@@ -787,7 +910,7 @@
 
     &::after{
       content: "";
-      width: 80rem;
+      flex: 1;
       height: 0.1rem;
       background-color: var(--Pink);
     }
@@ -796,6 +919,8 @@
   .TeamWork-Direction{
     display: flex;
     gap: 2rem;
+    justify-content: space-evenly;
+    align-items: center;
 
     .TeamWork-Left{
       display: flex;
@@ -807,18 +932,25 @@
         height: 20rem;
         border-radius: 2rem;
         border: 1px solid var(--white);
+        object-fit: cover;
       }
     }
 
     .TeamWork-Right{
-      margin-left: 17rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
       p{
         color: var(--white);
         max-width: 20rem;
+        max-width: 35rem;
+        line-height: 1.5;
+        font-size: 1.2rem;
       }
       img{
         width: 25rem;
-        height: 20rem;
+        height: auto;
+        object-fit: cover;
       }
 
     }
@@ -829,6 +961,8 @@
     display: flex;
     padding-top: 5rem;
     align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
 
 
     .precision, .creativity, .pasion{
@@ -876,7 +1010,7 @@
     white-space: nowrap;
     &::before{
       content: "";
-      width: 80rem;
+      flex: 1;
       height: 0.1rem;
       background-color: var(--DarkBlue);
     }
@@ -960,7 +1094,10 @@
     }
 
 
-  /*-----------------------------Menu Section----------------------------*/
+ /**********************************
+      MENU SECTION
+
+***********************************/
   .front-page-Menu{
     background-image: url("Imagenes/Menu portada Horizontal.png");
     background-repeat: no-repeat;
@@ -1011,7 +1148,7 @@
       color: var(--black);
       text-transform: uppercase;
       padding-right: 10rem;
-      font-size: 4rem;
+      font-size: 6rem;
       
      }
 
@@ -1117,22 +1254,31 @@
       flex-direction: column;
       justify-content: center;
 
+      h1{
+        
+      }
+
+
+      p{
+
+      }
+
       .clamshell-separator{
       display: flex;
       justify-content: center;
+      align-items: center;
+      img{
       object-fit: cover;
-      width: 11rem;
-      height: 11rem;
-      margin-left: 41rem;
-
-         &::before, &::after{
+      width: 7rem;
+      height: 5rem;
+      }
+      &::before, 
+      &::after{
         content: "";
         flex: 1;
-      background-color: var(--DarkBlue);
+        height: .11rem;
+        background-color: var(--Pink);
       }
-
-        
-      
     }
      }
     .works {
@@ -1460,40 +1606,122 @@
 
   }
 
+  /*Subsection wines*/
   .Wines-Section{
     background-color: var(--DarkBlue);
     min-height: 100vh;
     padding: 4rem 2rem;
 
-    h1{
+    .Wines-Direction{
+       display: flex;
+       gap:5rem;
+
+      .Wines-Left{
+
+      img{
+      object-fit: cover;
+      width: 30rem;
+      height: 78rem;
+
+      }
+    }
+      
+
+      .Wines-Right{
+         .Wines-header{
+       display: flex;
+       flex-direction: column;
+      
+     h1{
     font-family: var(--font-italianno);
     color: var(--Pink);
     text-align: center;
+    font-size: 5rem;
+    padding-bottom: 1rem;
     }
 
     .First-Paragrapf-Wines{
       font-family: var(--font-italianno);
-      color: var(--Pink);
+      color: var(--white);
       text-align: center;
+      font-size: 2rem;
+      padding-bottom: 0.7rem;
     }
 
-    img{
-      object-fit: cover;
-      width: 2rem;
-      height: 2rem;
-    }
-
-    .Wines-content{
+    .clamshell-separator{
       display: flex;
-      gap: 2rem;
-      .Lots-of-Wines{
-          object-fit: cover;
-      width: 2rem;
-      height: 2rem;
+      justify-content: center;
+      align-items: center;
+      img{
+      object-fit: cover;
+      width: 7rem;
+      height: 5rem;
+      }
+      &::before, 
+      &::after{
+        content: "";
+        flex: 1;
+        height: .11rem;
+        background-color: var(--Pink);
       }
     }
+
+    }
+
+    .wine-bottles{
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      .wine{
+        border: 1px solid var(--Pink);
+        border-radius: 10px;
+        padding: 2rem;
+        display: flex;
+        gap: 2rem;
+        .wine-img{
+          img{
+            object-fit: cover;
+            width: 5rem;
+            height: 15rem;
+          }
+        }
+      
+
+      .wine-description{
+        h2{
+          font-family: var(--font-italianna);
+          color: var(--Pink);
+          font-size: 1.3rem;
+        }
+
+        span{
+          font-family: var(--font-italianna);
+          color: var(--Pink);
+          font-size: 1.3rem;
+        }
+
+        p{
+           font-size: 1.5rem;
+           font-family: var(--font-playfair);
+           color: var(--white);
+        }
+      }
+    }
+
   }
-   /*-----------------------------Contact Section------------------------------------------------*/
+
+      }
+
+    }
+
+    }
+  
+   
+  /**********************************
+      CONTACT SECTION
+
+***********************************/
+
    .Contact-Section{
     background-color: var(--beige);
     min-height: 100vh;
@@ -1531,16 +1759,74 @@
 
    .div-frontpage-contact{
     display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 4rem;
 
-    .svg{
+
+    .contact-dates{
+
+      h1{
+        font-family: var(--font-italiana);
+        color: var(--DarkBlue);
+        font-size: 4rem;
+        padding-bottom: 1rem;
+        text-transform: uppercase;
+      }
+
+      p{
+        font-family: var(--font-playfair);
+        color: var(--DarkBlue);
+        max-width: 45ch;
+        line-height: 1.5;
+        font-size: 1.3;
+      }
+       .svg{
       display: flex;
       flex-direction: row-reverse;
+      justify-content: flex-end;
+      align-items: center;
+      gap:1.5rem;
+
+      img{
+        width: 3rem;
+        height: 3rem;
+        object-fit: cover;
+      }
     }
 
+    }
+    
     .Contact-Picture{
-      width: 20rem;
-      height: 20rem;
+      
+      img{
+        width: 35rem;
+        height: 45rem;
+        object-fit: cover;
+      }
     }
    }
+   }
+
+
+   /*Subsection reserve*/
+   .Reserve{
+    background-color: var(--DarkBlue);
+    min-height: 100vh;
+    padding: 4rem 2rem;
+
+    .Contact-Map {
+    width: 35rem;
+    height: 30rem;
+    border-radius: 2rem;
+    overflow: hidden;
+    border: 1px solid var(--Pink);
+
+    iframe {
+        width: 100%;
+        height: 100%;
+        border: none;
+    }
+}
    }
 
