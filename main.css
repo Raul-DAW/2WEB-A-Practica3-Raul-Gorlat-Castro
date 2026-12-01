@@ -556,6 +556,62 @@
   .Footer-content{
     display: flex;
     justify-content: space-evenly;
+
+    .All-RIGHTS-RESERVE{
+        h1{
+        font-family: var(--font-italiana);
+        color: var(--white);
+      }
+
+      p{
+         font-family: var(--font-italiana);
+        color: var(--white);
+      }
+    }
+
+    .Footer-Nav-Bar{
+      li{
+        list-style: none;
+      }
+      a{
+        text-decoration: none;
+        color: var(--white);
+      }
+    }
+
+    .General-info{
+       display: flex;
+       flex-direction: column;
+      .svg-text{
+       display: flex;
+       gap: 2rem;
+       p{
+        color: var(--white);
+       }
+      }
+
+      .email{
+        width: 3.7rem;
+        height: 3rem;
+      }
+    }
+
+    .Social-Media{
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 1.2rem;
+      gap: .7rem;
+      
+      p{
+        color: var(--white);
+        font-family: var(--font-playfair);
+      }
+      .SocialM-icons{
+        display: flex;
+        gap: 1.2rem
+      }
+    }
   }
 }
 
@@ -1061,13 +1117,21 @@
       flex-direction: column;
       justify-content: center;
 
-          .clamshell-separator{
+      .clamshell-separator{
       display: flex;
       justify-content: center;
       object-fit: cover;
       width: 11rem;
       height: 11rem;
-      margin-left: 37rem;
+      margin-left: 41rem;
+
+         &::before, &::after{
+        content: "";
+        flex: 1;
+      background-color: var(--DarkBlue);
+      }
+
+        
       
     }
      }
@@ -1140,7 +1204,7 @@
             justify-content: flex-end;
             align-items: flex-start;
             padding: clamp(1.2rem, 0.767rem + 1.444vw, 2.5rem);
-            background: rgba(255, 193, 45, .9);
+            background: var(--flesh_pink);
 
             opacity: 0;
             transform:translateY(1rem);
@@ -1395,6 +1459,40 @@
 }
 
   }
+
+  .Wines-Section{
+    background-color: var(--DarkBlue);
+    min-height: 100vh;
+    padding: 4rem 2rem;
+
+    h1{
+    font-family: var(--font-italianno);
+    color: var(--Pink);
+    text-align: center;
+    }
+
+    .First-Paragrapf-Wines{
+      font-family: var(--font-italianno);
+      color: var(--Pink);
+      text-align: center;
+    }
+
+    img{
+      object-fit: cover;
+      width: 2rem;
+      height: 2rem;
+    }
+
+    .Wines-content{
+      display: flex;
+      gap: 2rem;
+      .Lots-of-Wines{
+          object-fit: cover;
+      width: 2rem;
+      height: 2rem;
+      }
+    }
+  }
    /*-----------------------------Contact Section------------------------------------------------*/
    .Contact-Section{
     background-color: var(--beige);
@@ -1430,7 +1528,6 @@
   }
      }
    }
-
 
    .div-frontpage-contact{
     display: flex;
