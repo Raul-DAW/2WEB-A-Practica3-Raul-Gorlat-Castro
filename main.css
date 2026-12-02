@@ -1815,18 +1815,48 @@
     min-height: 100vh;
     padding: 4rem 2rem;
 
+    .General-Reserve{
+      display: flex;
+      align-items: center;
+      justify-content: space-evenly;
+
+          h1{
+      text-align: center;
+       color: var(--Pink);
+       font-family: var(--font-playfair);
+    }
     .Contact-Map {
+       
+      .text-map{
+        display: flex;
+        flex-direction: column;
+        gap:1rem;
+        h2{
+          font-family: var(--font-playfair);   
+          color: var(--white);
+          font-size: 1.5rem;  
+        }
+
+        p{
+          font-family: var(--font-playfair);   
+          color: var(--white);
+          font-size: 1rem; 
+          max-width: 30ch; 
+         }
+
+
+      }
+    
+    iframe { 
+    margin-top: 2rem;  
     width: 35rem;
     height: 30rem;
-    border-radius: 2rem;
-    overflow: hidden;
-    border: 1px solid var(--Pink);
-
-    iframe {
-        width: 100%;
-        height: 100%;
-        border: none;
+    border-radius: 10px;
+    border: 5px solid var(--Pink)
     }
 }
+    }
+
+    
    }
 
