@@ -29,33 +29,29 @@ html{
 }
 /**********************************
       HOME SECTION
-
 ***********************************/
 
-/*Front-page section*/
+/* SubSection Front-page*/
 .front-page-home{
   background-image: url("Imagenes/pezzzz.png");
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
-   padding: 2rem;
   min-height: 100vh;
-  
-
   
 .Nav-Bar-home {
   background-color: var(--purple);
   position: fixed;
+  width: 100%;
+  z-index: 1;
   top: 0;
   left: 0;
-  width: 100%;
-  z-index: 10;
+ 
 
   ul {
     display: flex;
-    align-items: center;
     gap: 3rem;
-    padding: 1.5rem 4rem;
+    padding: 1.7rem 4rem;
   }
 
   .Logo {
@@ -97,6 +93,7 @@ html{
       }
 
       &::after {
+        /* the pink item that enters from the right */
         content: attr(data-replace);
         position: absolute;
         top: 0;
@@ -106,6 +103,7 @@ html{
         display: flex;
         align-items: center;
         color: var(--Pink);
+        /* we move it to the right so that it’s not visible for now */
         transform: translateX(200%);
         transition: transform .4s ease-in-out;
       }
@@ -115,6 +113,7 @@ html{
 
         &:before {
           transform: scaleX(1);
+          /* we pass the size of the underline to the original */
           transform-origin: left center;
         }
 
@@ -133,30 +132,30 @@ html{
     .front-page_Text{
       display: flex;
       flex-direction: column;
-      padding: 13rem 2rem;
-      gap: 1rem;
+      padding: 22.5rem;
+      gap: 1.9rem;
       align-items: center;
        h1{
       font-family: var(--font-italiana);
-      color: var(--white);
+      color: var(--beige);
       text-transform: uppercase;
-      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.65),
-             0 4px 16px rgba(0, 0, 0, 0.35);
+      font-size: 3rem;
      }
 
     p{
-      color: var(--white);
+      color: var(--flesh_pink);
       font-family: var(--font-italiana);
-      text-shadow: 0 3px 9px rgba(0, 0, 0, 0.65);
+      font-size: 1.5rem;
+      font-weight: bold;
      }
     
 
     button{
-      background-color: var(--DarkBlue);
+      background-color: var(--beige);
       border-color: var(--flesh_pink);
       font-family: var(--font-jacques);
       padding: 1.9rem 3rem;
-      margin: 7.7rem 8rem 0 6rem;
+      
       transition: transform 0.5s ease;
 
       &:hover{
@@ -165,7 +164,7 @@ html{
        
       a{
         text-decoration: none;
-        color: var(--white);
+        color: var(--DarkBlue);
         transition: 0.5s;
     }
     }   
@@ -176,7 +175,7 @@ html{
 /*Subsection History*/
  .History{
   background-color: var(--beige);
-  min-height: 80vh;
+  min-height: 70vh;
   padding: 3rem 4rem;
  
 
@@ -202,6 +201,7 @@ html{
  .History-Left{
   display: flex;
   flex-direction: column;
+  align-items: center;
   gap: 2rem;
   padding: 3rem 3rem;
 
@@ -242,10 +242,15 @@ html{
    padding: 1rem;
    border-bottom: 1px solid var(--black);
    padding-bottom: 1rem;
+   transition: .2s;
 
    a{
     text-decoration: none;
     color: var(--black);
+
+    &:hover{
+    color: var(--DarkBlue);
+   }
    }
   }
  }
@@ -385,7 +390,7 @@ html{
       padding: 1rem;
       h1{
       font-family: var(--font-italianno);
-      font-size: 32;
+      font-size: 3rem;
       padding-bottom: 1rem;
       color: var(--DarkBlue);
       }
@@ -572,7 +577,7 @@ html{
   }
 
 
-  /*Subsection comments*/
+  /*Subsection comments-questions*/
 
   .Comments {
     background-image: url("Imagenes/Comentarios_Fondo.png");
@@ -605,18 +610,18 @@ html{
       top: 20rem;
       
 
-        /* Ocultamos los radios */
+        /* hidding the radios */
         input[type="radio"] {
             display: none;
         }
 
-        /* Ventana del slider */
+        /* Slider´s Window */
         .viewport {
             width: 790px;
             overflow: hidden;
         }
 
-        /* Cinta del slider */
+        /*slider tape*/
         .slider {
             display: flex;
             gap: 20px;
@@ -624,7 +629,7 @@ html{
             transition: transform .5s ease;
         }
 
-        /* Tarjetas */
+        /* Cards */
         .card {
           display: flex;
           flex-direction: column;
@@ -655,7 +660,7 @@ html{
             }
         }
 
-        /* Flechas */
+        /* arrows */
         .arrow {
             position: absolute;
             top: 50%;
@@ -690,7 +695,7 @@ html{
 
 }
 
-/* Controlamos el desplazamiento del slider */
+/* We control the movement of the slider. */
 
 #s1:checked ~ .viewport .slider {
     transform: translateX(0);
@@ -704,7 +709,7 @@ html{
     transform: translateX(-540px);
 }
 
-/* Controlamos qué flechas aparecen */
+/* Control over which arrows appear */
 
 #s1:checked ~ .n1 {
     display: block;
@@ -760,6 +765,11 @@ html{
       a{
         text-decoration: none;
         color: var(--white);
+        transition: 0.5s;
+        font-size: 1rem;
+        &:hover{
+          color: var(--Pink);
+        }
       }
     }
 
@@ -1291,6 +1301,8 @@ html{
       MENU SECTION
 
 ***********************************/
+
+/*Subsection fornt-page-Menu*/
   .front-page-Menu{
     background-image: url("Imagenes/Menu portada Horizontal.png");
     background-repeat: no-repeat;
@@ -1424,6 +1436,11 @@ html{
       margin-right: 7rem;
       font-family: var(--font-italianno);
       font-size: 2rem;
+      transition: .2s;
+
+      &:hover{
+        transform: scale(1.2);
+      }
 
     }  
 
@@ -1450,7 +1467,7 @@ html{
     justify-content: space-evenly;
 
     .First-Menu {
-        background-image: url("Imagenes/Tarjeta-Menu-1.png");
+        background-image: url("Imagenes/Menu3.png");
         background-size: 100% 100%;
         padding: 7rem 3rem;
         position: relative;
@@ -1645,6 +1662,8 @@ html{
      "texture street portrait";
 
      gap: clamp(.7rem, 1.1vw, 1.2rem);
+
+     
 
      .work{
         position: relative;
@@ -1975,7 +1994,7 @@ html{
 
       img{
       object-fit: cover;
-      width: 30rem;
+      width: 40rem;
       height: 78rem;
 
       }
@@ -1986,6 +2005,7 @@ html{
          .Wines-header{
        display: flex;
        flex-direction: column;
+        
       
      h1{
     font-family: var(--font-italianno);
@@ -1993,6 +2013,7 @@ html{
     text-align: center;
     font-size: 5rem;
     padding-bottom: 1rem;
+    padding-left: 6rem;
     }
 
     .First-Paragrapf-Wines{
@@ -2439,38 +2460,94 @@ html{
 .History-Details {
     background-color: var(--beige);
     min-height: 100vh;
-    padding: 2rem 4rem;
+   
 
-    .Nav-Bar-HistoryDetails {
-        ul {
-            display: flex;
-            align-items: center;
-            gap: 2rem;
-            padding: 2rem 4rem;
+   .Nav-Bar-HistoryDetails{
+  background-color: var(--purple);
+  position: fixed;
+  width: 100%;
+  z-index: 1;
+
+  ul {
+    display: flex;
+    gap: 3rem;
+    padding: 1.7rem 4rem;
+  }
+
+  .Logo {
+    margin-right: auto;
+  }
+
+  li {
+    list-style: none;
+    font-family: var(--font-italiana);
+
+    .nav-link {
+      text-decoration: none;
+      display: block;
+      overflow: hidden;
+      padding-block: .3rem;
+      color: var(--beige);
+      font-weight: 600;
+      font-size: 1.5rem;
+      letter-spacing: 1.2px;
+      white-space: nowrap;
+      position: relative;
+
+      span {
+        display: inline-block;
+        transition: transform .4s ease-in-out;
+      }
+
+      &::before {
+        content: "";
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        height: 2px;
+        background: var(--Pink);
+        transform: scaleX(0);
+        transform-origin: right center;
+        transition: transform .3s ease-in-out;
+      }
+
+      &::after {
+        /* el item mostaza que entra por la derecha */
+        content: attr(data-replace);
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        color: var(--Pink);
+        /* nos lo llevamos a la derecha para que por ahora no se vea */
+        transform: translateX(200%);
+        transition: transform .4s ease-in-out;
+      }
+
+      &:hover,
+      &:focus-visible {
+
+        &:before {
+          transform: scaleX(1);
+          /* pasamos el tamaño del subrayado al original */
+          transform-origin: left center;
         }
 
-        .Logo {
-            margin-right: auto;
+        &:after {
+          transform: translateX(0);
         }
 
-        li {
-            list-style: none;
-            color: var(--flesh_pink);
-            font-family: var(--font-italiana);
-            font-size: 1.4rem;
-
-            a {
-                text-decoration: none;
-                color: var(--Pink);
-                transition: .5s;
-
-                &:hover {
-                    color: var(--DarkBlue);
-                }
-            }
+        span {
+          transform: translateX(-200%);
         }
+      }
     }
-
+  }
+}
     h1 {
         display: flex;
         align-items: center;
@@ -2493,7 +2570,8 @@ html{
         flex-direction: column;
         text-align: center;
         gap: 5rem;
-        padding-top: 3rem;
+        padding: 2rem 3rem;
+        padding-top: 2rem;
 
         img {
             width: 23rem;
@@ -2507,8 +2585,8 @@ html{
             display: flex;
             flex-direction: row-reverse;
             align-items: center;
-            padding-right: 10rem;
-            justify-content: flex-end;
+            padding-top: 2rem;
+            justify-content: left;
 
             .History-Text {
                 display: flex;
@@ -2546,7 +2624,7 @@ html{
             display: flex;
             align-items: center;
             padding-left: 10rem;
-            justify-content: flex-end;
+            justify-content: right;
 
             .History-Text {
                 display: flex;
@@ -2624,3 +2702,5 @@ html{
 .menu-button {
     display: none;
 }
+
+
