@@ -637,6 +637,9 @@
         padding: 2rem;
 
         .Nav-Bar-HistoryDetails {
+            left:0;
+            top: 0;
+            
             ul {
                 padding: 1rem 2rem;
                 gap: 1rem;
