@@ -1766,23 +1766,6 @@ html{
         }
      }
 
-     @media(max-width: 1040px){
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        grid-template-rows: clamp(280px, 44vw, 420px) clamp(200px, 30vw, 300px) clamp(250px, 35vw,340px);
-        grid-template-areas:
-        "landscape landscape"
-        "portrait texture"
-        "portrait street";
-     }
-
-     @media(max-width: 640px){
-        grid-template-columns: 1fr;
-        grid-template-areas:
-        "landscape"
-        "street"
-        "texture"
-        "portrait";
-     }
 }
 
 .works__foot{
@@ -1799,11 +1782,6 @@ html{
         max-width: 76ch;
     }
 
-    @media(max-width: 1040px){
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 2rem;
-    }
 }
 
 .series{
@@ -1833,26 +1811,6 @@ html{
             justify-self: end;
             border: 1px solid red;
             grid-column: 2 / 3;
-        }
-
-        @media(max-width: 1040px){
-            grid-template-columns: minmax(0, 1fr);
-            align-items: start;
-            gap: 0.5rem;
-
-            .eyebrow{
-                grid-column: 1 / -1;
-            }
-
-            h3{
-                    grid-column: 1 / -1;
-            }
-
-            p:not(.eyebrow){
-                 grid-column: 1 / -1;
-                 margin-top: 1rem;
-                 max-width: 100%;
-            }
         }
     }
 
@@ -1966,13 +1924,6 @@ html{
                     }
                 }
 
-                @media(max-width: 640px){
-                    grid-template-columns: 2rem 4rem minmax(0, 1fr) 2rem;
-                    .series-item__thumb{
-                        width: 4rem;
-
-                    }
-                }
             }
         }
     }

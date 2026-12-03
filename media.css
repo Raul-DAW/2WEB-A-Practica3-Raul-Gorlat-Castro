@@ -1,4 +1,4 @@
-/*Mediaquery tablet=>1024px*/
+/*Mediaquery Tablet*/
 
 @media screen and (max-width: 1024px) {
 
@@ -17,18 +17,17 @@
         }
 
         .Nav-Bar-home {
+            ul {
+                gap: 1rem;
+                padding: 1.5rem 2rem;
+            }
 
-    ul {
-        gap: 1rem;
-        padding: 1.5rem 2rem;
-    }
-
-    li {
-        a {
-            font-size: 1.2rem;
+            li {
+                a {
+                    font-size: 1.2rem;
+                }
+            }
         }
-    }
-}
 
         .front-page_Text {
             padding: 6rem 2rem;
@@ -42,50 +41,48 @@
 
     /* History */
 
-    /* History - Tablet */
+    .History {
+        padding: 3rem 2rem;
+        min-height: auto;
 
-.History {
-    padding: 3rem 2rem;
-    min-height: auto;
-
-    .History-Direction {
-        gap: 2rem;
-        align-items: center;
-        justify-content: center;
-        padding-top: 2rem;
-    }
-
-    .History-Left {
-        flex: 1;
-        min-width: 0;
-        padding: 0;
-        align-items: center;
-        gap: 1.5rem;
-
-        img {
-            width: 100%;
-            max-width: 16rem;
-            height: auto;
-        }
-    }
-
-    .History-Right {
-        flex: 2;
-        min-width: 0;
-        padding: 0;
-
-        p {
-            max-width: 100%;
-            letter-spacing: 0;
-            line-height: 1.6;
-            text-align: left;
+        .History-Direction {
+            gap: 2rem;
+            align-items: center;
+            justify-content: center;
+            padding-top: 2rem;
         }
 
-        button {
-            align-self: center;
+        .History-Left {
+            flex: 1;
+            min-width: 0;
+            padding: 0;
+            align-items: center;
+            gap: 1.5rem;
+
+            img {
+                width: 100%;
+                max-width: 16rem;
+                height: auto;
+            }
+        }
+
+        .History-Right {
+            flex: 2;
+            min-width: 0;
+            padding: 0;
+
+            p {
+                max-width: 100%;
+                letter-spacing: 0;
+                line-height: 1.6;
+                text-align: left;
+            }
+
+            button {
+                align-self: center;
+            }
         }
     }
-}
 
 
     /* Dining Room */
@@ -126,82 +123,79 @@
 
     /* Our Philosophy */
 
-    /* Our Philosophy - Tablet */
+    .Our-Phylosofy {
+        padding: 3rem 2rem;
+        min-height: auto;
+        background-size: contain;
+        background-position: bottom left;
+        background-color: #F6F0ED;
 
-.Our-Phylosofy {
-    padding: 3rem 2rem;
-    min-height: auto;
-
-    background-size: contain;
-    background-position: bottom left;
-    background-color: #F6F0ED;
-
-    .philosophy-header {
-        p {
-            font-size: 2.5rem;
-        }
-
-        .Line-philosophy {
-            width: 9rem;
-        }
-
-        .philosophy-star {
-            width: 3rem;
-        }
-    }
-
-    .All-Phylosofy {
-        gap: 2rem;
-        align-items: flex-start;
-        padding-top: 2rem;
-        padding-bottom: 15rem;
-
-        .Text-Phylosophy {
-            flex: 1;
-            min-width: 0;
-            padding: 0;
-
-            h1 {
-                font-size: 2.2rem;
-            }
-
+        .philosophy-header {
             p {
-                line-height: 1.6;
+                font-size: 2.5rem;
+            }
+
+            .Line-philosophy {
+                width: 9rem;
+            }
+
+            .philosophy-star {
+                width: 3rem;
             }
         }
 
-        .Phylosofy-Explication {
-            flex: 1.2;
-            min-width: 0;
-            gap: 1.5rem;
+        .All-Phylosofy {
+            gap: 2rem;
+            align-items: flex-start;
+            padding-top: 2rem;
+            padding-bottom: 15rem;
 
-            .Our-Details {
-                gap: .5rem;
+            .Text-Phylosophy {
+                flex: 1;
+                min-width: 0;
+                padding: 0;
 
-                img {
-                    width: 2.5rem;
-                    height: 2.5rem;
-                    flex-shrink: 0;
+                h1 {
+                    font-size: 2.2rem;
                 }
 
-                .Vertical-Line {
-                    width: .5rem;
-                    height: 6rem;
+                p {
+                    line-height: 1.6;
                 }
+            }
 
-                .Our-Details-Text {
-                    min-width: 0;
+            .Phylosofy-Explication {
+                flex: 1.2;
+                min-width: 0;
+                gap: 1.5rem;
 
-                    p {
-                        max-width: 100%;
-                        font-size: .95rem;
-                        line-height: 1.5;
+                .Our-Details {
+                    gap: .5rem;
+
+                    img {
+                        width: 2.5rem;
+                        height: 2.5rem;
+                        flex-shrink: 0;
+                    }
+
+                    .Vertical-Line {
+                        width: .5rem;
+                        height: 6rem;
+                    }
+
+                    .Our-Details-Text {
+                        min-width: 0;
+
+                        p {
+                            max-width: 100%;
+                            font-size: .95rem;
+                            line-height: 1.5;
+                        }
                     }
                 }
             }
         }
     }
-}
 
 
     /* Awards */
@@ -213,7 +207,7 @@
             gap: 2rem;
 
             button {
-               display: none;
+                display: none;
             }
         }
 
@@ -366,7 +360,8 @@
             }
 
             .TeamWork-Right {
-                gap:1rem;
+                gap: 1rem;
+
                 p {
                     font-size: 1rem;
                 }
@@ -531,89 +526,94 @@
              CONTACT SECTION
     ***********************************/
 
+    /* Contact Questions */
+
     .Contact-Section {
-    padding: 6rem 2rem 2rem;
-    min-height: auto;
+        padding: 6rem 2rem 2rem;
+        min-height: auto;
 
-    .div-frontpage-contact {
-        flex-direction: column;
-        gap: 2rem;
+        .div-frontpage-contact {
+            flex-direction: column;
+            gap: 2rem;
 
-        .contact-dates {
-            width: 100%;
-
-            h1 {
-                font-size: 3rem;
-            }
-
-            p {
-                font-size: 1rem;
-            }
-        }
-
-        .Contact-Picture {
-            padding-top: 0;
-            width: 100%;
-            text-align: center;
-
-            img {
+            .contact-dates {
                 width: 100%;
-                max-width: 30rem;
-                height: auto;
+
+                h1 {
+                    font-size: 3rem;
+                }
+
+                p {
+                    font-size: 1rem;
+                }
+            }
+
+            .Contact-Picture {
+                padding-top: 0;
+                width: 100%;
+                text-align: center;
+
+                img {
+                    width: 100%;
+                    max-width: 30rem;
+                    height: auto;
+                }
             }
         }
     }
-}
 
     .Contact-Map {
         width: 100%;
     }
 
-    /*Subsection book.-reserve*/
+
+    /*Subsection Book-Reserve*/
+
     .Reserve {
-    padding: 3rem 2rem;
-    min-height: auto;
+        padding: 3rem 2rem;
+        min-height: auto;
 
-    .General-Reserve {
-        flex-direction: column;
-        gap: 3rem;
+        .General-Reserve {
+            flex-direction: column;
+            gap: 3rem;
 
-        .Contact-Map {
-            width: 100%;
-            height: auto;
-
-            iframe {
+            .Contact-Map {
                 width: 100%;
-                height: 25rem;
-            }
-        }
+                height: auto;
 
-        .Book-table {
-            width: 100%;
-            padding: 2rem;
-
-            .Inputs-P {
-                gap: 1rem;
-
-                input {
+                iframe {
                     width: 100%;
-                    min-width: 0;
+                    height: 25rem;
                 }
             }
 
-            .Number-quest {
-                input {
-                    width: 100%;
-                }
-            }
-
-            button {
+            .Book-table {
                 width: 100%;
-                padding: 1rem;
+                padding: 2rem;
+
+                .Inputs-P {
+                    gap: 1rem;
+
+                    input {
+                        width: 100%;
+                        min-width: 0;
+                    }
+                }
+
+                .Number-quest {
+                    input {
+                        width: 100%;
+                    }
+                }
+
+                button {
+                    width: 100%;
+                    padding: 1rem;
+                }
             }
         }
     }
-}
+
 
     /**********************************
                   FOOTER
@@ -628,44 +628,101 @@
         }
     }
 
+
     /**********************************
-              MOre Extra History SECTION
+              MORE HISTORY SECTION
     ***********************************/
-    /* History Details */
 
-/*History Details*/
+    .History-Details {
+        padding: 2rem;
 
-.History-Details {
-    padding: 2rem;
-
-    .Nav-Bar-HistoryDetails {
-        ul {
-            padding: 1rem 2rem;
-            gap: 1rem;
-        }
-    }
-
-    .History-Stages {
-        gap: 3rem;
-
-        .History-Origin,
-        .History-Legacy {
-            padding-right: 0;
+        .Nav-Bar-HistoryDetails {
+            ul {
+                padding: 1rem 2rem;
+                gap: 1rem;
+            }
         }
 
-        .History-Creation {
-            padding-left: 0;
-        }
+        .History-Stages {
+            gap: 3rem;
 
-        img {
-            width: 15rem;
-            height: 15rem;
+            .History-Origin,
+            .History-Legacy {
+                padding-right: 0;
+            }
+
+            .History-Creation {
+                padding-left: 0;
+            }
+
+            img {
+                width: 15rem;
+                height: 15rem;
+            }
         }
     }
 }
+
+
+/**********************************
+       DISHES GALLERY - TABLET
+***********************************/
+
+/* Media queries transferred from main.css */
+
+@media screen and (max-width: 1040px) {
+
+    .Dishes-Gallery {
+
+        .works {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+
+            grid-template-rows: clamp(280px, 44vw, 420px)
+                                clamp(200px, 30vw, 300px)
+                                clamp(250px, 35vw, 340px);
+
+            grid-template-areas:
+                "landscape landscape"
+                "portrait texture"
+                "portrait street";
+        }
+
+        .works__foot {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 2rem;
+        }
+
+        .series {
+
+            .series__heading {
+                grid-template-columns: minmax(0, 1fr);
+                align-items: start;
+                gap: .5rem;
+
+                .eyebrow {
+                    grid-column: 1 / -1;
+                }
+
+                h3 {
+                    grid-column: 1 / -1;
+                }
+
+                p:not(.eyebrow) {
+                    grid-column: 1 / -1;
+                    margin-top: 1rem;
+                    max-width: 100%;
+                }
+            }
+        }
+    }
 }
 
-/*Mediaquery Phone=>1024px*/
+
+/**********************************
+         MEDIAQUERY PHONE
+***********************************/
+
 @media screen and (max-width: 640px) {
 
     /**********************************
@@ -677,19 +734,18 @@
     .front-page-home {
         padding: 1rem;
 
-       .Nav-Bar-home {
+        .Nav-Bar-home {
+            ul {
+                gap: .7rem;
+                padding: 1rem;
+            }
 
-    ul {
-        gap: .7rem;
-        padding: 1rem;
-    }
-
-    li {
-        a {
-            font-size: .9rem;
+            li {
+                a {
+                    font-size: .9rem;
+                }
+            }
         }
-    }
-}
 
         .front-page_Text {
             padding: 8rem 1rem;
@@ -851,7 +907,7 @@
                 }
             }
 
-            button{
+            button {
                 top: 12rem;
             }
         }
@@ -964,7 +1020,7 @@
     }
 
 
-    /*SubSection Our Cookers */
+    /* Subsection Our Cookers */
 
     .Our-Cookers {
         padding: 2rem 1rem;
@@ -1013,6 +1069,7 @@
 
             .TeamWork-Right {
                 gap: 1rem;
+
                 p {
                     text-align: center;
                     font-size: .9rem;
@@ -1081,7 +1138,7 @@
               MENU SECTION
     ***********************************/
 
-    /* SubsectionFront Page */
+    /* Subsection Front Page */
 
     .front-page-Menu {
 
@@ -1159,6 +1216,7 @@
         padding: 2rem 1rem;
 
         .Gallery-Text {
+
             h1 {
                 font-size: 2rem;
             }
@@ -1167,10 +1225,39 @@
                 font-size: .9rem;
             }
         }
+
+        /* Media queries transferred from main.css */
+
+        .works {
+            grid-template-columns: 1fr;
+
+            grid-template-areas:
+                "landscape"
+                "street"
+                "texture"
+                "portrait";
+        }
+
+        .series {
+
+            .series-list {
+
+                .series-item {
+
+                    .series-item__link {
+                        grid-template-columns: 2rem 4rem minmax(0, 1fr) 2rem;
+
+                        .series-item__thumb {
+                            width: 4rem;
+                        }
+                    }
+                }
+            }
+        }
     }
 
 
-    /*Subsection  Wines */
+    /* Subsection Wines */
 
     .Wines-Section {
         padding: 2rem 1rem;
@@ -1184,6 +1271,7 @@
             }
 
             .Wines-Right {
+
                 .Wines-header {
                     h1 {
                         font-size: 3rem;
@@ -1222,93 +1310,94 @@
              CONTACT SECTION
     ***********************************/
 
-    /*Subsection contact-Questions*/
+    /* Subsection Contact-Questions */
 
     .Contact-Section {
-    padding: 6rem 1rem 2rem;
+        padding: 6rem 1rem 2rem;
 
-    .div-frontpage-contact {
+        .div-frontpage-contact {
 
-        .contact-dates {
+            .contact-dates {
 
-            h1 {
-                font-size: 2rem;
-            }
+                h1 {
+                    font-size: 2rem;
+                }
 
-            .faq__list {
+                .faq__list {
 
-                .faq-item {
+                    .faq-item {
 
-                    summary {
-                        font-size: 1rem;
-                    }
+                        summary {
+                            font-size: 1rem;
+                        }
 
-                    p {
-                        font-size: .9rem;
+                        p {
+                            font-size: .9rem;
+                        }
                     }
                 }
             }
         }
     }
-}
 
     .Contact-Map {
         width: 100%;
         height: 20rem;
     }
 
-    /*Subsection Reserve*/
 
-.Reserve {
-    padding: 2rem 1rem;
+    /* Subsection Reserve */
 
-    h1 {
-        font-size: 2rem;
-        text-align: center;
-        padding-bottom: 2rem;
-    }
+    .Reserve {
+        padding: 2rem 1rem;
 
-    .General-Reserve {
-        gap: 2rem;
+        h1 {
+            font-size: 2rem;
+            text-align: center;
+            padding-bottom: 2rem;
+        }
 
-        .Contact-Map {
+        .General-Reserve {
+            gap: 2rem;
 
-            .text-map {
-                text-align: center;
+            .Contact-Map {
 
-                h2 {
+                .text-map {
+                    text-align: center;
+
+                    h2 {
+                        font-size: 2rem;
+                    }
+                }
+
+                iframe {
+                    height: 18rem;
+                }
+            }
+
+            .Book-table {
+                padding: 2rem 1rem;
+
+                h3 {
                     font-size: 2rem;
+                    text-align: center;
                 }
-            }
 
-            iframe {
-                height: 18rem;
-            }
-        }
+                .Inputs-P {
+                    flex-direction: column;
+                    align-items: flex-start;
+                    width: 100%;
+                    gap: .5rem;
+                }
 
-        .Book-table {
-            padding: 2rem 1rem;
-
-            h3 {
-                font-size: 2rem;
-                text-align: center;
-            }
-
-            .Inputs-P {
-                flex-direction: column;
-                align-items: flex-start;
-                width: 100%;
-                gap: .5rem;
-            }
-
-            .Number-quest {
-                input {
-                    padding: 1rem;
+                .Number-quest {
+                    input {
+                        padding: 1rem;
+                    }
                 }
             }
         }
     }
-}
 
 
     /**********************************
@@ -1333,66 +1422,65 @@
     }
 
 
-     /**********************************
-                  More History Section
+    /**********************************
+              MORE HISTORY SECTION
     ***********************************/
 
-/*History Details*/
+    .History-Details {
+        padding: 2rem 1rem;
 
-.History-Details {
-    padding: 2rem 1rem;
+        .Nav-Bar-HistoryDetails {
+            ul {
+                padding: 1rem 0;
+                gap: .7rem;
+                flex-wrap: wrap;
+            }
 
-    .Nav-Bar-HistoryDetails {
-        ul {
-            padding: 1rem 0;
-            gap: .7rem;
-            flex-wrap: wrap;
+            li {
+                font-size: 1rem;
+            }
         }
 
-        li {
-            font-size: 1rem;
-        }
-    }
-
-    h1 {
-        font-size: 2rem;
-        white-space: normal;
-    }
-
-    .History-Stages {
-        gap: 3rem;
-
-        img {
-            width: 15rem;
-            height: 15rem;
-            max-width: 100%;
+        h1 {
+            font-size: 2rem;
+            white-space: normal;
         }
 
-        .History-Origin,
-        .History-Creation,
-        .History-Legacy {
-            flex-direction: column-reverse;
-            align-items: center;
-            padding: 0;
-            gap: 1rem;
+        .History-Stages {
+            gap: 3rem;
 
-            .History-Text {
-                margin: 0;
+            img {
+                width: 15rem;
+                height: 15rem;
+                max-width: 100%;
+            }
 
-                h2, span, p {
-                    text-align: center;
-                }
+            .History-Origin,
+            .History-Creation,
+            .History-Legacy {
+                flex-direction: column-reverse;
+                align-items: center;
+                padding: 0;
+                gap: 1rem;
 
-                h2 {
-                    font-size: 1.5rem;
-                }
+                .History-Text {
+                    margin: 0;
 
-                span {
-                    font-size: 1.5rem;
-                }
+                    h2, span, p {
+                        text-align: center;
+                    }
 
-                p {
-                    font-size: .9rem;
+                    h2 {
+                        font-size: 1.5rem;
+                    }
+
+                    span {
+                        font-size: 1.5rem;
+                    }
+
+                    p {
+                        font-size: .9rem;
+                    }
                 }
             }
         }
@@ -1400,12 +1488,9 @@
 }
 
 
-}
-
-
-/* ----------------------------------
-          Burguer menu
----------------------------------- */
+/**********************************
+             BURGUER MENU
+***********************************/
 
 @media screen and (max-width: 1024px) {
 
@@ -1443,7 +1528,7 @@
     }
 
 
-    /*Burguer buttom */
+    /* Burguer button */
 
     .menu-toggle {
         position: relative;
@@ -1465,7 +1550,6 @@
             border-radius: 99px;
             left: 50%;
             transform: translateX(-50%);
-
             transition: .3s ease-out;
 
             &:nth-child(1) {
@@ -1530,7 +1614,6 @@
                 visibility: visible;
                 pointer-events: auto;
                 transform: translateX(0);
-
                 border-bottom: 1px solid var(--flesh_pink);
             }
 
@@ -1561,9 +1644,9 @@
 }
 
 
-/*In Phone sis neccesary have the menu burguer samller*/
+/* Burguer Menu - Phone */
 
-@media (max-width: 640px) {
+@media screen and (max-width: 640px) {
 
     .menu-toggle {
         width: 2.5rem;
