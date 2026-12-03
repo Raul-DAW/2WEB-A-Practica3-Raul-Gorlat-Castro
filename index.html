@@ -5,31 +5,64 @@
     <title>Home</title>
     <link rel="stylesheet" href="main.css">
     <link rel="stylesheet" href="media.css">
+     <script src="burguer.js" defer></script>
 </head>
 <body>
    <!--Section front-page-->
-   <section class="front-page-home">
- 
-    <div class="Nav-Bar-home">
-      <ul>
-        <li class="Logo"><a>ABYSSÉ</a></li>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="team.html">Team</a></li>
-        <li><a href="menu.html">Menu</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
+  <section class="front-page-home">
+
+    <div class="Nav-Bar-home" id="primary-navigation">
+        <ul>
+            <li class="Logo">
+    <a href="index.html" class="nav-link" data-replace="ABYSSÉ">
+        <span>ABYSSÉ</span>
+    </a>
+</li>
+
+            <!-- Burger menu -->
+            <li class="menu-button">
+                <button class="menu-toggle" id="nav-icon"
+                        type="button"
+                        aria-expanded="false"
+                        aria-controls="primary-navigation"
+                        aria-label="Open Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </li>
+
+            <li>
+                <a href="index.html" class="nav-link" data-replace="Home">
+                    <span>Home</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="team.html" class="nav-link" data-replace="Team">
+                    <span>Team</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="menu.html" class="nav-link" data-replace="Menu">
+                    <span>Menu</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="contact.html" class="nav-link" data-replace="Contact">
+                    <span>Contact</span>
+                </a>
+            </li>
+        </ul>
     </div>
 
- <div class="front-page_Text">
- <h1>A Place Beneath the Surface</h1>
-    <p>FINE DINING . OCEAN VIEWS .EXCEPTIONAL CUISINE</p>
-    <button><a href="contact.html">RESERVE A TABLE →</a></button>
- </div>
+    <div class="front-page_Text">
+        <h1>A Place Beneath the Surface</h1>
+        <p>FINE DINING . OCEAN VIEWS .EXCEPTIONAL CUISINE</p>
+        <button><a href="contact.html">RESERVE A TABLE →</a></button>
+    </div>
 
-
-
-   </section> 
-
+</section>
    <!--SubSection History-->
   
    <section class="History">

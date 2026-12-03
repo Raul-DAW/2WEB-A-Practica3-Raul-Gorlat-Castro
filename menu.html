@@ -6,28 +6,66 @@
     <title>Menu</title>
     <link rel="stylesheet" href="main.css">
     <link rel="stylesheet" href="media.css">
+    <script src="burguer.js" defer></script>
 </head>
 <body>
     <!--Section front-page-->
-   <section class="front-page-Menu">
-    
-    <div class="Nav-Bar-Menu">
-      <ul>
-        <li class="Logo-Menu"><a>ABYSSÉ</a></li>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="team.html">Team</a></li>
-        <li><a href="menu.html">Menu</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
+<!--Section front-page-->
+<section class="front-page-Menu">
+
+    <div class="Nav-Bar-Menu" id="primary-navigation">
+        <ul>
+           <li class="Logo-Menu Logo">
+    <a href="index.html" class="nav-link" data-replace="ABYSSÉ">
+        <span>ABYSSÉ</span>
+    </a>
+</li>
+
+            <!-- Burger menu -->
+            <li class="menu-button">
+                <button class="menu-toggle" id="nav-icon"
+                        type="button"
+                        aria-expanded="false"
+                        aria-controls="primary-navigation"
+                        aria-label="Open Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </li>
+
+            <li>
+                <a href="index.html" class="nav-link" data-replace="Home">
+                    <span>Home</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="team.html" class="nav-link" data-replace="Team">
+                    <span>Team</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="menu.html" class="nav-link" data-replace="Menu">
+                    <span>Menu</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="contact.html" class="nav-link" data-replace="Contact">
+                    <span>Contact</span>
+                </a>
+            </li>
+        </ul>
     </div>
 
- <div class="front-page_Text_Menu">
-     <h1>Menu</h1>
-    <p>A Culinary Journey Inspired by the sea</p>
+    <div class="front-page_Text_Menu">
+        <h1>Menu</h1>
+        <p>A Culinary Journey Inspired by the sea</p>
 
-    <button>Explore our menu→</button>
-  </div>
-   </section> 
+        <button>Explore our menu→</button>
+    </div>
+
+</section>
 
    <!--SubSection Tasting Menus-->
 

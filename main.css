@@ -42,41 +42,94 @@ html{
   min-height: 100vh;
   
 
-   .Nav-Bar-home {
-    background-color: var(--purple);
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    z-index: 10;
+  
+.Nav-Bar-home {
+  background-color: var(--purple);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
 
-    ul {
+  ul {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    padding: 1.5rem 4rem;
+  }
+
+  .Logo {
+    margin-right: auto;
+  }
+
+  li {
+    list-style: none;
+    font-family: var(--font-italiana);
+
+    .nav-link {
+      text-decoration: none;
+      display: block;
+      overflow: hidden;
+      padding-block: .3rem;
+      color: var(--beige);
+      font-weight: 600;
+      font-size: 1.5rem;
+      letter-spacing: 1.2px;
+      white-space: nowrap;
+      position: relative;
+
+      span {
+        display: inline-block;
+        transition: transform .4s ease-in-out;
+      }
+
+      &::before {
+        content: "";
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        height: 2px;
+        background: var(--Pink);
+        transform: scaleX(0);
+        transform-origin: right center;
+        transition: transform .3s ease-in-out;
+      }
+
+      &::after {
+        content: attr(data-replace);
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
         display: flex;
         align-items: center;
-        gap: 3rem;
-        padding: 1.5rem 4rem;
-    }
+        color: var(--Pink);
+        transform: translateX(200%);
+        transition: transform .4s ease-in-out;
+      }
 
-    .Logo {
-        margin-right: auto;
-    }
+      &:hover,
+      &:focus-visible {
 
-    li {
-        list-style: none;
-        font-family: var(--font-italiana);
-
-        a {
-            text-decoration: none;
-            color: var(--beige);
-            font-size: 1.5rem;
-            transition: 0.5s;
-
-            &:hover {
-                color: var(--Pink);
-            }
+        &:before {
+          transform: scaleX(1);
+          transform-origin: left center;
         }
+
+        &:after {
+          transform: translateX(0);
+        }
+
+        span {
+          transform: translateX(-200%);
+        }
+      }
     }
+  }
 }
+
 
     
 
@@ -90,26 +143,34 @@ html{
       font-family: var(--font-italiana);
       color: var(--white);
       text-transform: uppercase;
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.65),
+             0 4px 16px rgba(0, 0, 0, 0.35);
      }
 
     p{
       color: var(--white);
       font-family: var(--font-italiana);
+      text-shadow: 0 3px 9px rgba(0, 0, 0, 0.65);
      }
     
 
     button{
-      background-color: var(--flesh_pink);
-      color: var(--white);
-      border-color: var(--Pink);
+      background-color: var(--DarkBlue);
+      border-color: var(--flesh_pink);
       font-family: var(--font-jacques);
-      padding: 2rem 2rem;
-      margin:6rem 6rem 0 6rem;
+      padding: 1.9rem 3rem;
+      margin: 7.7rem 8rem 0 6rem;
+      transition: transform 0.5s ease;
+
+      &:hover{
+        transform: scale(1.1);
+      }
        
       a{
         text-decoration: none;
         color: var(--white);
-      }
+        transition: 0.5s;
+    }
     }   
   }
 
@@ -758,40 +819,91 @@ html{
    min-height:100vh;
 
 
-      .Nav-Bar-Team{
-    background-color: var(--beige);
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    z-index: 10;
+     .Nav-Bar-Team {
+  background-color: var(--purple);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
 
-    ul {
+  ul {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    padding: 1.5rem 4rem;
+  }
+
+  .Logo {
+    margin-right: auto;
+  }
+
+  li {
+    list-style: none;
+    font-family: var(--font-italiana);
+
+    .nav-link {
+      text-decoration: none;
+      display: block;
+      overflow: hidden;
+      padding-block: .3rem;
+      color: var(--beige);
+      font-weight: 600;
+      font-size: 1.5rem;
+      letter-spacing: 1.2px;
+      white-space: nowrap;
+      position: relative;
+
+      span {
+        display: inline-block;
+        transition: transform .4s ease-in-out;
+      }
+
+      &::before {
+        content: "";
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        height: 2px;
+        background: var(--Pink);
+        transform: scaleX(0);
+        transform-origin: right center;
+        transition: transform .3s ease-in-out;
+      }
+
+      &::after {
+        content: attr(data-replace);
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
         display: flex;
         align-items: center;
-        gap: 3rem;
-        padding: 1.5rem 4rem;
-    }
+        color: var(--Pink);
+        transform: translateX(200%);
+        transition: transform .4s ease-in-out;
+      }
 
-    .Logo-Team {
-        margin-right: auto;
-    }
+      &:hover,
+      &:focus-visible {
 
-    li {
-        list-style: none;
-        font-family: var(--font-italiana);
-
-        a {
-            text-decoration: none;
-            color: var(--purple);
-            font-size: 1.5rem;
-            transition: 0.5s;
-
-            &:hover {
-                color: var(--Pink);
-            }
+        &:before {
+          transform: scaleX(1);
+          transform-origin: left center;
         }
+
+        &:after {
+          transform: translateX(0);
+        }
+
+        span {
+          transform: translateX(-200%);
+        }
+      }
     }
+  }
 }
 
     .front-page_Text-Team{
@@ -1189,48 +1301,99 @@ html{
     background-position: center;
     min-height: 100vh;
 
-     .Nav-Bar-Menu{
-    background-color: var(--purple);
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    z-index: 10;
+    .Nav-Bar-Menu {
+  background-color: var(--purple);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
 
-    ul {
+  ul {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    padding: 1.5rem 4rem;
+  }
+
+  .Logo-Menu {
+    margin-right: auto;
+  }
+
+  li {
+    list-style: none;
+    font-family: var(--font-italiana);
+
+    .nav-link {
+      text-decoration: none;
+      display: block;
+      overflow: hidden;
+      padding-block: .3rem;
+      color: var(--beige);
+      font-weight: 600;
+      font-size: 1.5rem;
+      letter-spacing: 1.2px;
+      white-space: nowrap;
+      position: relative;
+
+      span {
+        display: inline-block;
+        transition: transform .4s ease-in-out;
+      }
+
+      &::before {
+        content: "";
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        height: 2px;
+        background: var(--Pink);
+        transform: scaleX(0);
+        transform-origin: right center;
+        transition: transform .3s ease-in-out;
+      }
+
+      &::after {
+        content: attr(data-replace);
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
         display: flex;
         align-items: center;
-        gap: 3rem;
-        padding: 1.5rem 4rem;
-    }
+        color: var(--Pink);
+        transform: translateX(200%);
+        transition: transform .4s ease-in-out;
+      }
 
-    .Logo-Menu {
-        margin-right: auto;
-    }
+      &:hover,
+      &:focus-visible {
 
-    li {
-        list-style: none;
-        font-family: var(--font-italiana);
-
-        a {
-            text-decoration: none;
-            color: var(--beige);
-            font-size: 1.5rem;
-            transition: 0.5s;
-
-            &:hover {
-                color: var(--Pink);
-            }
+        &:before {
+          transform: scaleX(1);
+          transform-origin: left center;
         }
+
+        &:after {
+          transform: translateX(0);
+        }
+
+        span {
+          transform: translateX(-200%);
+        }
+      }
     }
+  }
 }
 
     .front-page_Text_Menu{ 
      display: flex;
      align-items: flex-end;
      flex-direction: column;
-     padding: 9rem 6rem;
-     gap: 3rem;
+     padding: 17rem 6rem;
+     gap: 2rem;
 
        h1{
       font-family: var(--font-italianno);
@@ -1238,14 +1401,21 @@ html{
       text-transform: uppercase;
       padding-right: 10rem;
       font-size: 6rem;
+      letter-spacing: 0.12rem;
+      line-height: 1.1;
+      
       
      }
 
     p{
       color: var(--black);
       font-family: var(--font-italiana);
+      font-size: 2rem;
       padding-right: 8rem;
        max-width: 25ch;
+       line-height: 1.5;
+       letter-spacing: 0.04rem;
+       text-align: right;
      }
      
      button{
@@ -2399,4 +2569,10 @@ html{
             }
         }
     }
+}
+
+/* Ocultamos el menú hamburguesa en escritorio */
+
+.menu-button {
+    display: none;
 }

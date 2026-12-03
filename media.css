@@ -1239,3 +1239,198 @@
 
 
 }
+
+
+/* ----------------------------------
+          MENU HAMBURGUESA
+---------------------------------- */
+
+@media (max-width: 1024px) {
+
+    #primary-navigation {
+
+        ul {
+            flex-wrap: wrap;
+            gap: 0;
+            padding: 1rem 2rem;
+        }
+
+        .Logo {
+            margin-right: auto;
+        }
+
+        .menu-button {
+            display: block;
+        }
+
+        /* Ocultamos los enlaces del menú */
+
+        li:not(.Logo, .menu-button) {
+            width: 100%;
+            max-height: 0;
+            overflow: hidden;
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+            transform: translateX(100%);
+
+            transition: opacity .4s ease,
+                        transform .4s ease-in-out,
+                        max-height .4s ease;
+        }
+    }
+
+
+    /* Botón hamburguesa */
+
+    .menu-toggle {
+        position: relative;
+        display: block;
+        flex-shrink: 0;
+        width: 48px;
+        height: 48px;
+        border: 0;
+        padding: 0;
+        margin: 0;
+        background: transparent;
+        cursor: pointer;
+        z-index: 9;
+
+        span {
+            position: absolute;
+            height: 2px;
+            background: var(--beige);
+            border-radius: 99px;
+            left: 50%;
+            transform: translateX(-50%);
+
+            transition: .3s ease-out;
+
+            &:nth-child(1) {
+                top: 15px;
+                width: 1.6rem;
+            }
+
+            &:nth-child(2) {
+                top: 22px;
+                width: 1.6rem;
+            }
+
+            &:nth-child(3) {
+                top: 29px;
+                width: 1.2rem;
+            }
+        }
+    }
+
+
+    /* Menu Open */
+
+    body.menu-open {
+
+        /* Bloqueamos el scroll de la página */
+
+        overflow: hidden;
+
+        /* Hacemos la X con el menú hamburguesa */
+
+        .menu-toggle span {
+
+            &:nth-child(1) {
+                top: 22px;
+                width: 1.6rem;
+                transform: translateX(-50%) rotate(45deg);
+            }
+
+            &:nth-child(2) {
+                opacity: 0;
+                transform: translateX(-50%) scale(.1);
+            }
+
+            &:nth-child(3) {
+                top: 22px;
+                width: 1.6rem;
+                transform: translateX(-50%) rotate(-45deg);
+            }
+        }
+
+
+        /* Mostramos los enlaces */
+
+        #primary-navigation {
+            height: 100vh;
+            height: 100dvh;
+            overflow-y: auto;
+
+            li:not(.Logo, .menu-button) {
+                max-height: 10rem;
+                opacity: 1;
+                visibility: visible;
+                pointer-events: auto;
+                transform: translateX(0);
+
+                border-bottom: 1px solid var(--flesh_pink);
+            }
+
+            .nav-link {
+                overflow: visible;
+                font-size: clamp(2rem, 4vw, 4rem);
+                padding-block: 1rem;
+
+                &::before,
+                &::after {
+                    display: none;
+                }
+
+                span {
+                    transform: none !important;
+                    transition: none;
+                }
+
+                &:hover,
+                &:focus-visible,
+                &:active {
+                    color: var(--Pink);
+                    transform: translateX(.2rem);
+                }
+            }
+        }
+    }
+}
+
+
+/* En móvil hacemos la hamburguesa más pequeña */
+
+@media (max-width: 640px) {
+
+    .menu-toggle {
+        width: 2.5rem;
+        height: 2.5rem;
+
+        span {
+
+            &:nth-child(1) {
+                top: 12px;
+            }
+
+            &:nth-child(2) {
+                top: 19px;
+            }
+
+            &:nth-child(3) {
+                top: 26px;
+            }
+        }
+    }
+
+    body.menu-open {
+
+        .menu-toggle span {
+
+            &:nth-child(1),
+            &:nth-child(3) {
+                top: 19px;
+            }
+        }
+    }
+}
