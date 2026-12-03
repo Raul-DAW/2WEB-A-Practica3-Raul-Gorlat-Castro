@@ -19,11 +19,18 @@
         }
 
         .Nav-Bar-home {
-            ul {
-                padding: 1rem 2rem;
-                gap: 1rem;
-            }
+
+    ul {
+        gap: 1rem;
+        padding: 1.5rem 2rem;
+    }
+
+    li {
+        a {
+            font-size: 1.2rem;
         }
+    }
+}
 
         .front-page_Text {
             padding: 6rem 2rem;
@@ -281,6 +288,7 @@
             }
 
             .TeamWork-Right {
+                gap:1rem;
                 p {
                     font-size: 1rem;
                 }
@@ -338,6 +346,7 @@
     /* Front Page */
 
     .front-page-Menu {
+        background-position: left center;
 
         .Nav-Bar-Menu {
             ul {
@@ -503,6 +512,42 @@
             gap: 2rem;
         }
     }
+
+    /**********************************
+              MOre Extra History SECTION
+    ***********************************/
+    /* History Details */
+
+/*History Details*/
+
+.History-Details {
+    padding: 2rem;
+
+    .Nav-Bar-HistoryDetails {
+        ul {
+            padding: 1rem 2rem;
+            gap: 1rem;
+        }
+    }
+
+    .History-Stages {
+        gap: 3rem;
+
+        .History-Origin,
+        .History-Legacy {
+            padding-right: 0;
+        }
+
+        .History-Creation {
+            padding-left: 0;
+        }
+
+        img {
+            width: 15rem;
+            height: 15rem;
+        }
+    }
+}
 }
 /**********************************
           MOBILE - 640px
@@ -519,17 +564,19 @@
     .front-page-home {
         padding: 1rem;
 
-        .Nav-Bar-home {
-            ul {
-                padding: 1rem 0;
-                gap: .7rem;
-                flex-wrap: wrap;
-            }
+       .Nav-Bar-home {
 
-            li {
-                font-size: 1rem;
-            }
+    ul {
+        gap: .7rem;
+        padding: 1rem;
+    }
+
+    li {
+        a {
+            font-size: .9rem;
         }
+    }
+}
 
         .front-page_Text {
             padding: 8rem 1rem;
@@ -847,12 +894,15 @@
             }
 
             .TeamWork-Right {
+                gap: 1rem;
                 p {
                     text-align: center;
+                    font-size: .9rem;
                 }
 
                 img {
                     width: 18rem;
+                    max-width: 100%;
                 }
             }
         }
@@ -1118,4 +1168,74 @@
             }
         }
     }
+
+
+     /**********************************
+                  More History Section
+    ***********************************/
+     /* History Details */
+
+/*History Details*/
+
+.History-Details {
+    padding: 2rem 1rem;
+
+    .Nav-Bar-HistoryDetails {
+        ul {
+            padding: 1rem 0;
+            gap: .7rem;
+            flex-wrap: wrap;
+        }
+
+        li {
+            font-size: 1rem;
+        }
+    }
+
+    h1 {
+        font-size: 2rem;
+        white-space: normal;
+    }
+
+    .History-Stages {
+        gap: 3rem;
+
+        img {
+            width: 15rem;
+            height: 15rem;
+            max-width: 100%;
+        }
+
+        .History-Origin,
+        .History-Creation,
+        .History-Legacy {
+            flex-direction: column-reverse;
+            align-items: center;
+            padding: 0;
+            gap: 1rem;
+
+            .History-Text {
+                margin: 0;
+
+                h2, span, p {
+                    text-align: center;
+                }
+
+                h2 {
+                    font-size: 1.5rem;
+                }
+
+                span {
+                    font-size: 1.5rem;
+                }
+
+                p {
+                    font-size: .9rem;
+                }
+            }
+        }
+    }
+}
+
+
 }

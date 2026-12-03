@@ -23,6 +23,10 @@
    padding: 0;
    box-sizing: border-box;
 }
+
+html{
+  scroll-behavior: smooth;
+}
 /**********************************
       HOME SECTION
 
@@ -30,53 +34,58 @@
 
 /*Front-page section*/
 .front-page-home{
+  background-image: url("Imagenes/pezzzz.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
    padding: 2rem;
-  position: relative;
   min-height: 100vh;
-   .background-video video{
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      min-height: 100%;
-      z-index: -1;
-   }
+  
 
-   .Nav-Bar-home{
-    ul{
-      display: flex;
-     align-items: center;
-     gap:2rem;
-     padding: 2rem 4rem;   
+   .Nav-Bar-home {
+    background-color: var(--purple);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
 
-    }  
-     .Logo{
-       margin-right: auto;
-     }
-
-     li{
-       list-style: none;
-       color: var(--flesh_pink);
-       font-family: var(--font-italiana);
-       font-size: 1.4rem;
-
-       a{
-    text-decoration: none;
-    color: var(--Pink);
-     transition: 0.5s;
-    
-    &:hover{
-        color: var(--flesh_pink);
+    ul {
+        display: flex;
+        align-items: center;
+        gap: 3rem;
+        padding: 1.5rem 4rem;
     }
 
-  }
-     }
-   }
+    .Logo {
+        margin-right: auto;
+    }
+
+    li {
+        list-style: none;
+        font-family: var(--font-italiana);
+
+        a {
+            text-decoration: none;
+            color: var(--beige);
+            font-size: 1.5rem;
+            transition: 0.5s;
+
+            &:hover {
+                color: var(--Pink);
+            }
+        }
+    }
+}
 
     
 
     .front-page_Text{
-      padding: 8rem 2rem;
+      display: flex;
+      flex-direction: column;
+      padding: 13rem 2rem;
+      gap: 1rem;
+      align-items: center;
        h1{
       font-family: var(--font-italiana);
       color: var(--white);
@@ -87,17 +96,23 @@
       color: var(--white);
       font-family: var(--font-italiana);
      }
-    }
+    
 
     button{
-      background-color: transparent;
+      background-color: var(--flesh_pink);
       color: var(--white);
       border-color: var(--Pink);
       font-family: var(--font-jacques);
       padding: 2rem 2rem;
-      margin-left: 6rem;
-
+      margin:6rem 6rem 0 6rem;
+       
+      a{
+        text-decoration: none;
+        color: var(--white);
+      }
     }   
+  }
+
 }
 
 /*Subsection History*/
@@ -169,6 +184,11 @@
    padding: 1rem;
    border-bottom: 1px solid var(--black);
    padding-bottom: 1rem;
+
+   a{
+    text-decoration: none;
+    color: var(--black);
+   }
   }
  }
 
@@ -738,40 +758,48 @@
    min-height:100vh;
 
 
-   .Nav-Bar-Team{
-      ul{
-      display: flex;
-     align-items: center;
-     gap:2rem;
-     padding: 2rem 4rem;   
+      .Nav-Bar-Team{
+    background-color: var(--beige);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
 
-    }  
-     .Logo-Team{
-       margin-right: auto;
-     }
-
-     li{
-       list-style: none;
-       color: var(--flesh_pink);
-       font-family: var(--font-italiana);
-       font-size: 1.4rem;
-
-       a{
-    text-decoration: none;
-    color: var(--Pink);
-     transition: 0.5s;
-    
-    &:hover{
-        color: var(--flesh_pink);
+    ul {
+        display: flex;
+        align-items: center;
+        gap: 3rem;
+        padding: 1.5rem 4rem;
     }
 
-  }
-     }
-   }
+    .Logo-Team {
+        margin-right: auto;
+    }
+
+    li {
+        list-style: none;
+        font-family: var(--font-italiana);
+
+        a {
+            text-decoration: none;
+            color: var(--purple);
+            font-size: 1.5rem;
+            transition: 0.5s;
+
+            &:hover {
+                color: var(--Pink);
+            }
+        }
+    }
+}
 
     .front-page_Text-Team{
-      padding: 20rem 2rem;
-      text-align: center;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     flex-direction: column;
+     padding-top: 28rem;
        h1{
       font-family: var(--font-italianno);
       color: var(--white);
@@ -940,9 +968,10 @@
       display: flex;
       flex-direction: column;
       align-items: center;
+      gap: 2rem;
       p{
         color: var(--white);
-        max-width: 20rem;
+        font-family: var(--font-playfair);
         max-width: 35rem;
         line-height: 1.5;
         font-size: 1.2rem;
@@ -1020,25 +1049,48 @@
     display: flex;
     flex-direction: column;
     text-align: center;
-    gap: 3rem;
+    gap: 4rem;
+    padding-top: 3rem;
+
+    img{
+        flex-shrink: 0;
+        width: 13rem;
+        height: 13rem;
+      }
 
     .Sommelier{
      display: flex;
      flex-direction: row-reverse;
-     padding-right: 26rem;
+     padding-right: 44rem;
+     align-items: center;
 
      .Text-presentation{
       display: flex;
       flex-direction: column;
       margin-left: 2rem;
     
-       h2, span{
+       h2{
+        font-family: var(--font-italianna);
+        color: var(--DarkBlue);
+        font-size: 2rem;
+        padding-bottom: .5rem;
+        text-align: left;
+      }
+
+      span{
+        font-family: var(--font-italianno);
+        color: var(--Pink);
+        font-size: 2rem;
         text-align: left;
       }
 
       p{
-        max-width: 80ch;
-        line-height: 1.2rem;
+        font-family: var(--font-playfair);
+        color: var(--DarkBlue);
+        max-width: 65ch;
+        line-height: 1.5;
+        padding-top: .5rem;
+        text-align: left;
       }
 
       }
@@ -1049,20 +1101,35 @@
 
     .Service{
       display: flex;
-      padding-left: 24rem;
+      padding-left: 44rem;
 
      .Text-presentation{
       display: flex;
       flex-direction: column;
       margin-right: 2rem;
 
-      h2, span{
+       h2{
+        font-family: var(--font-italianna);
+        color: var(--DarkBlue);
+        font-size: 2rem;
+        padding-bottom: .5rem;
+        text-align: right;
+      }
+
+      span{
+        font-family: var(--font-italianno);
+        color: var(--Pink);
+        font-size: 2rem;
         text-align: right;
       }
 
       p{
-        max-width: 80ch;
-        line-height: 1.2rem;
+        font-family: var(--font-playfair);
+        color: var(--DarkBlue);
+        max-width: 65ch;
+        line-height: 1.5;
+        padding-top: .5rem;
+        text-align: right;
       }
      
      }
@@ -1071,21 +1138,38 @@
     .HouseKeeping{
       display: flex;
      flex-direction: row-reverse;
-     padding-right: 26rem;
+     padding-right: 44rem;
+     padding-bottom: 2rem;
 
      .Text-presentation{
       display: flex;
       flex-direction: column;
       margin-left: 2rem;
     
-       h2, span{
+       h2{
+        font-family: var(--font-italianna);
+        color: var(--DarkBlue);
+        font-size: 2rem;
+        padding-bottom: .5rem;
+        text-align: left;
+      }
+
+      span{
+        font-family: var(--font-italianno);
+        color: var(--Pink);
+        font-size: 2rem;
         text-align: left;
       }
 
       p{
-        max-width: 80ch;
-        line-height: 1.2rem;
+        font-family: var(--font-playfair);
+        color: var(--DarkBlue);
+        max-width: 65ch;
+        line-height: 1.5;
+        padding-top: .5rem;
+        text-align: left;
       }
+
      
      }
      
@@ -1105,36 +1189,41 @@
     background-position: center;
     min-height: 100vh;
 
-    .Nav-Bar-Menu{
-      ul{
-      display: flex;
-     align-items: center;
-     gap:2rem;
-     padding: 2rem 4rem;   
+     .Nav-Bar-Menu{
+    background-color: var(--purple);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
 
-    }  
-     .Logo-Menu{
-       margin-right: auto;
-     }
-
-     li{
-       list-style: none;
-       color: var(--flesh_pink);
-       font-family: var(--font-italiana);
-       font-size: 1.4rem;
-
-       a{
-    text-decoration: none;
-    color: var(--Pink);
-     transition: 0.5s;
-    
-    &:hover{
-        color: var(--flesh_pink);
+    ul {
+        display: flex;
+        align-items: center;
+        gap: 3rem;
+        padding: 1.5rem 4rem;
     }
 
-  }
-     }
-   }
+    .Logo-Menu {
+        margin-right: auto;
+    }
+
+    li {
+        list-style: none;
+        font-family: var(--font-italiana);
+
+        a {
+            text-decoration: none;
+            color: var(--beige);
+            font-size: 1.5rem;
+            transition: 0.5s;
+
+            &:hover {
+                color: var(--Pink);
+            }
+        }
+    }
+}
 
     .front-page_Text_Menu{ 
      display: flex;
@@ -1185,62 +1274,148 @@
       color: var(--Pink);
       font-family: var(--font-italianno);
       text-align: center;
-      font-size: 3rem;    
+      font-size: 4rem;    
+      padding-bottom: 2rem;
     }
 
-    .Menu{
-      display: flex;
-      justify-content: space-evenly;
+    .Menu {
+    display: flex;
+    justify-content: space-evenly;
 
-      .First-Menu{
+    .First-Menu {
         background-image: url("Imagenes/Tarjeta-Menu-1.png");
         background-size: 100% 100%;
         padding: 7rem 3rem;
-        position:relative;
+        position: relative;
+        width: 30rem;
+        box-sizing: border-box;
+        text-align: center;
 
-        h1{
-          position:absolute;
-          color: var(--DarkBlue);
-          font-family: var(--font-italiana);
-          top: 3rem;
-          right: 14rem;
-          font-size: 1rem;
+        h1 {
+            position: absolute;
+            color: var(--DarkBlue);
+            font-family: var(--font-italiana);
+            top: 3rem;
+            left: 0;
+            right: 0;
+            font-size: 1.3rem;
+            letter-spacing: 1px;
         }
 
-        h2{
-          color: var(--DarkBlue);
-
+        h2 {
+            color: var(--DarkBlue);
+            font-family: var(--font-italiana);
+            font-size: 1rem;
+            margin-top: 1rem;
+            letter-spacing: 2px;
         }
-        
-        h3{
-          color: var(--DarkBlue);
+
+        h3 {
+            color: var(--DarkBlue);
+            font-family: var(--font-playfair);
+            font-size: 1.2rem;
+            font-weight: 500;
+            margin: .4rem 0;
         }
 
-        p{
-          color: var(--DarkBlue);
+        p {
+            color: var(--DarkBlue);
+            font-family: var(--font-playfair);
+            font-size: .9rem;
+            line-height: 1.5;
         }
-        
-      }
+    }
 
-        .Second-Menu{
+    .Second-Menu {
         background-image: url("Imagenes/Menu 2 tarjeta.png");
         background-size: 100% 100%;
-        padding: 9rem 3rem;
+        padding: 7rem 3rem;
         position: relative;
-        
+        width: 30rem;
+        box-sizing: border-box;
+        text-align: center;
 
-         h1{
-          color: var(--Pink);
-          font-family: var(--font-italiana);
-          top: 4rem;
-          right: 10rem;
-          font-size: 1rem;
-          position: absolute;
-
+        h1 {
+            color: var(--Pink);
+            font-family: var(--font-italiana);
+            top: 3rem;
+            left: 0;
+            right: 0;
+            font-size: 1.3rem;
+            position: absolute;
+            letter-spacing: 1px;
         }
-        
-      }
+
+        h2 {
+            color: var(--Pink);
+            font-family: var(--font-italiana);
+            font-size: 1rem;
+            margin-top: 1rem;
+            letter-spacing: 2px;
+        }
+
+        h3 {
+            color: var(--beige);
+            font-family: var(--font-playfair);
+            font-size: 1.2rem;
+            font-weight: 500;
+            margin: .4rem 0;
+        }
+
+        p {
+            color: var(--beige);
+            font-family: var(--font-playfair);
+            font-size: .9rem;
+            font-style: italic;
+            line-height: 1.5;
+        }
     }
+
+    .Third-Menu {
+    background-image: url("Imagenes/Menu3.png");
+    background-size: 100% 100%;
+    padding: 7rem 3rem;
+    position: relative;
+    width: 30rem;
+    box-sizing: border-box;
+    text-align: center;
+
+    h1 {
+        position: absolute;
+        color: var(--purple);
+        font-family: var(--font-italiana);
+        top: 3rem;
+        left: 0;
+        right: 0;
+        font-size: 1.3rem;
+        letter-spacing: 1px;
+    }
+
+    h2 {
+        color: var(--purple);
+        font-family: var(--font-italiana);
+        font-size: 1rem;
+        margin-top: 1rem;
+        letter-spacing: 2px;
+    }
+
+    h3 {
+        color: var(--DarkBlue);
+        font-family: var(--font-playfair);
+        font-size: 1.2rem;
+        font-weight: 500;
+        margin: .4rem 0;
+    }
+
+    p {
+        color: var(--DarkBlue);
+        font-family: var(--font-playfair);
+        font-size: .9rem;
+        font-style: italic;
+        line-height: 1.5;
+    }
+}
+}
   }
 
    /*Dishes Gallery*/
@@ -1253,20 +1428,33 @@
       display: flex;
       flex-direction: column;
       justify-content: center;
+      align-items: center;
+      padding-bottom: 1rem;
 
       h1{
-        
+        font-family: var(--font-italianno);
+        color: var(--DarkBlue);
+        font-size: 4rem;
+        text-align: center;
+        padding-bottom: 1rem;
       }
 
 
       p{
-
+         font-family: var(--font-playfair);
+        color: var(--DarkBlue);
+        font-size: 1.1rem;
+        max-width: 100ch;
+        line-height: 1.5;
+        text-align: center;
+        padding-bottom: 1rem;
       }
 
       .clamshell-separator{
       display: flex;
       justify-content: center;
       align-items: center;
+      width: 100%;
       img{
       object-fit: cover;
       width: 7rem;
@@ -1688,6 +1876,7 @@
       
 
       .wine-description{
+        padding-top: 2.3rem;
         h2{
           font-family: var(--font-italianna);
           color: var(--Pink);
@@ -1722,91 +1911,157 @@
 
 ***********************************/
 
-   .Contact-Section{
+   .Contact-Section {
     background-color: var(--beige);
     min-height: 100vh;
     padding: 2rem 4rem;
-    .Nav-Bar-Contact{
-    ul{
-      display: flex;
-     align-items: center;
-     gap:2rem;
-     padding: 2rem 4rem;   
 
-    }  
-     .Logo{
-       margin-right: auto;
-     }
+    .Nav-Bar-Contact {
+        background-color: var(--purple);
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 10;
 
-     li{
-       list-style: none;
-       color: var(--flesh_pink);
-       font-family: var(--font-italiana);
-       font-size: 1.4rem;
+        ul {
+            display: flex;
+            align-items: center;
+            gap: 3rem;
+            padding: 1.5rem 4rem;
+        }
 
-       a{
-    text-decoration: none;
-    color: var(--Pink);
-     transition: 0.5s;
-    
-    &:hover{
-        color: var(--flesh_pink);
+        .Logo {
+            margin-right: auto;
+        }
+
+        li {
+            list-style: none;
+            font-family: var(--font-italiana);
+
+            a {
+                text-decoration: none;
+                color: var(--beige);
+                font-size: 1.5rem;
+                transition: 0.5s;
+
+                &:hover {
+                    color: var(--Pink);
+                }
+            }
+        }
     }
 
-  }
-     }
-   }
+    .div-frontpage-contact {
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        gap: 4rem;
 
-   .div-frontpage-contact{
-    display: flex;
-    justify-content: space-evenly;
-    align-items: center;
-    gap: 4rem;
+        .contact-dates {
 
+            h1 {
+                font-family: var(--font-italiana);
+                color: var(--DarkBlue);
+                font-size: 4rem;
+                padding-bottom: 1rem;
+                text-transform: uppercase;
+            }
 
-    .contact-dates{
+            p {
+                font-family: var(--font-playfair);
+                color: var(--DarkBlue);
+                max-width: 45ch;
+                line-height: 1.5;
+                font-size: 1.3rem;
+            }
 
-      h1{
-        font-family: var(--font-italiana);
-        color: var(--DarkBlue);
-        font-size: 4rem;
-        padding-bottom: 1rem;
-        text-transform: uppercase;
-      }
+            /*---------------- ACORDEÓN ----------------*/
 
-      p{
-        font-family: var(--font-playfair);
-        color: var(--DarkBlue);
-        max-width: 45ch;
-        line-height: 1.5;
-        font-size: 1.3;
-      }
-       .svg{
-      display: flex;
-      flex-direction: row-reverse;
-      justify-content: flex-end;
-      align-items: center;
-      gap:1.5rem;
+            .faq__list {
+                margin-top: 2rem;
+                border-top: 1px solid var(--DarkBlue);
 
-      img{
-        width: 3rem;
-        height: 3rem;
-        object-fit: cover;
-      }
+                .faq-item {
+                    border-bottom: 1px solid var(--DarkBlue);
+                    padding-block: 1rem;
+
+                    display: block;
+                    interpolate-size: allow-keywords;
+
+                    summary {
+                        font-family: var(--font-playfair);
+                        color: var(--DarkBlue);
+                        font-weight: 500;
+                        font-size: 1.2rem;
+                        list-style: none;
+
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                        gap: 1rem;
+                        cursor: pointer;
+
+                        &::after {
+                            content: "+";
+                            font-size: 1.5rem;
+                            font-weight: 300;
+                            transition: transform .2s ease-in-out,
+                                        color .3s ease;
+                        }
+
+                        &::-webkit-details-marker {
+                            display: none;
+                        }
+
+                        &:hover {
+                            &::after {
+                                color: var(--Pink);
+                            }
+                        }
+                    }
+
+                    &[open] summary::after {
+                        transform: rotate(45deg);
+                        color: var(--Pink);
+                    }
+
+                    p {
+                        font-size: 1rem;
+                        color: var(--DarkBlue);
+                        line-height: 1.5;
+                        margin-top: 1rem;
+                        max-width: 90%;
+                    }
+
+                    /* Animación de apertura y cierre */
+
+                    &::details-content {
+                        block-size: 0;
+                        overflow: hidden;
+                        transition: block-size .5s ease-in-out,
+                                    content-visibility .5s ease allow-discrete;
+                    }
+
+                    &[open]::details-content {
+                        block-size: auto;
+                    }
+                }
+            }
+        }
+
+        .Contact-Picture {
+          padding-top: 5rem;
+
+            img {
+                width: 35rem;
+                height: 45rem;
+                object-fit: cover;
+                border: 5px solid pink;
+            }
+        }
     }
-
-    }
-    
-    .Contact-Picture{
-      
-      img{
-        width: 35rem;
-        height: 45rem;
-        object-fit: cover;
-      }
-    }
-   }
-   }
+}
 
 
    /*Subsection reserve*/
@@ -1815,16 +2070,19 @@
     min-height: 100vh;
     padding: 4rem 2rem;
 
+      h1{
+      text-align: center;
+       color: var(--Pink);
+       font-family: var(--font-playfair);
+       padding-bottom: 3rem;
+    }
+
     .General-Reserve{
       display: flex;
       align-items: center;
       justify-content: space-evenly;
 
-          h1{
-      text-align: center;
-       color: var(--Pink);
-       font-family: var(--font-playfair);
-    }
+        
     .Contact-Map {
        
       .text-map{
@@ -1834,7 +2092,7 @@
         h2{
           font-family: var(--font-playfair);   
           color: var(--white);
-          font-size: 1.5rem;  
+          font-size: 2.5rem;  
         }
 
         p{
@@ -1851,12 +2109,294 @@
     margin-top: 2rem;  
     width: 35rem;
     height: 30rem;
-    border-radius: 10px;
-    border: 5px solid var(--Pink)
+    border-radius: 20px;
+    border: 3px solid var(--Pink)
     }
+
 }
+
+  .Book-table{
+      background-color: var(--beige);
+      padding: 3rem 4rem; 
+      border-radius: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.5rem;
+
+      h3{
+        color: var(--DarkBlue);
+        font-size: 2rem;
+        font-family: var(--font-italiana);
+        
+      }
+
+      p{
+        color: var(--DarkBlue);
+        font-family: var(--font-playfair);
+      }
+
+      .Inputs-P{
+        display: flex;
+        align-items: center;
+        gap: 3rem;
+
+        p{
+          font-family: var(--font-playfair);
+          color: var(--DarkBlue);
+          font-weight: bold;
+        }
+
+        input{
+          width: 10rem;
+          padding: .7rem;
+          background-color: transparent;
+          border: 2px solid var(--DarkBlue);
+          border-radius: 5px;
+          &::placeholder{
+            font-family: var(--font-playfair);
+            color: var(--DarkBlue);
+          }
+          
+        }
+
+      }
+
+      .Number-quest{
+          display: flex;
+          flex-direction: column;
+          gap:1rem;
+          width: 100%;
+
+          p{
+            color: var(--DarkBlue);
+            font-family: var(--font-playfair);
+            font-size: 1.2rem;
+            font-weight: bold;
+          }
+          
+          input{
+            padding: 2rem 1rem;
+            background-color: transparent;
+            border: 2px solid var(--DarkBlue);
+            border-radius: 5px;
+            
+
+            &::placeholder{
+              font-family: var(--font-playfair);
+              color: var(--DarkBlue);
+
+            }
+          }
+
+          
+        }
+    
+    }
+
+     button{
+            background-color: var(--Pink);
+            color: var(--white);
+            padding: 1rem 10rem;
+            font-family: var(--font-playfair);
+            border-radius: 10px;
+            border: 2px solid var(--DarkBlue);
+          }
     }
 
     
    }
 
+   
+
+
+   /********
+    EXTRA SECTION MORE HISTORY
+    **********/
+
+    /*Subsection History Details*/
+
+/*Subsection History Details*/
+
+.History-Details {
+    background-color: var(--beige);
+    min-height: 100vh;
+    padding: 2rem 4rem;
+
+    .Nav-Bar-HistoryDetails {
+        ul {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            padding: 2rem 4rem;
+        }
+
+        .Logo {
+            margin-right: auto;
+        }
+
+        li {
+            list-style: none;
+            color: var(--flesh_pink);
+            font-family: var(--font-italiana);
+            font-size: 1.4rem;
+
+            a {
+                text-decoration: none;
+                color: var(--Pink);
+                transition: .5s;
+
+                &:hover {
+                    color: var(--DarkBlue);
+                }
+            }
+        }
+    }
+
+    h1 {
+        display: flex;
+        align-items: center;
+        gap: 1.2rem;
+        color: var(--DarkBlue);
+        font-family: var(--font-italianno);
+        font-size: 3rem;
+        white-space: nowrap;
+
+        &::before {
+            content: "";
+            flex: 1;
+            height: .1rem;
+            background-color: var(--DarkBlue);
+        }
+    }
+
+    .History-Stages {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        gap: 5rem;
+        padding-top: 3rem;
+
+        img {
+            width: 23rem;
+            height: 23rem;
+            object-fit: cover;
+            border-radius: 10px;
+            flex-shrink: 0;
+        }
+
+        .History-Origin {
+            display: flex;
+            flex-direction: row-reverse;
+            align-items: center;
+            padding-right: 10rem;
+            justify-content: flex-end;
+
+            .History-Text {
+                display: flex;
+                flex-direction: column;
+                margin-left: 2rem;
+
+                h2, span, p {
+                    text-align: left;
+                }
+
+                h2 {
+                    color: var(--DarkBlue);
+                    font-family: var(--font-italiana);
+                    font-size: 2rem;
+                }
+
+                span {
+                    color: var(--Pink);
+                    font-family: var(--font-italianno);
+                    font-size: 2rem;
+                }
+
+                p {
+                    color: var(--DarkBlue);
+                    font-family: var(--font-playfair);
+                    max-width: 60ch;
+                    line-height: 1.5;
+                    font-size: 1rem;
+                    padding-top: 1rem;
+                }
+            }
+        }
+
+        .History-Creation {
+            display: flex;
+            align-items: center;
+            padding-left: 10rem;
+            justify-content: flex-end;
+
+            .History-Text {
+                display: flex;
+                flex-direction: column;
+                margin-right: 2rem;
+
+                h2, span, p {
+                    text-align: right;
+                }
+
+                h2 {
+                    color: var(--DarkBlue);
+                    font-family: var(--font-italiana);
+                    font-size: 2rem;
+                }
+
+                span {
+                    color: var(--Pink);
+                    font-family: var(--font-italianno);
+                    font-size: 2rem;
+                }
+
+                p {
+                    color: var(--DarkBlue);
+                    font-family: var(--font-playfair);
+                    max-width: 65ch;
+                    line-height: 1.5;
+                    padding-top: 1rem;
+                }
+            }
+        }
+
+        .History-Legacy {
+            display: flex;
+            flex-direction: row-reverse;
+            align-items: center;
+            justify-content: flex-end;
+            padding-right: 15rem;
+
+            .History-Text {
+                display: flex;
+                flex-direction: column;
+                margin-left: 2rem;
+
+                h2, span, p {
+                    text-align: left;
+                }
+
+                h2 {
+                    color: var(--DarkBlue);
+                    font-family: var(--font-italiana);
+                    font-size: 2rem;
+                }
+
+                span {
+                    color: var(--Pink);
+                    font-family: var(--font-italianno);
+                    font-size: 2rem;
+                }
+
+                p {
+                    color: var(--DarkBlue);
+                    font-family: var(--font-playfair);
+                    max-width: 65ch;
+                    line-height: 1.5;
+                    padding-top: 1rem;
+                }
+            }
+        }
+    }
+}
