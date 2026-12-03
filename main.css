@@ -130,9 +130,6 @@ html{
   }
 }
 
-
-    
-
     .front-page_Text{
       display: flex;
       flex-direction: column;
@@ -2087,40 +2084,91 @@ html{
     padding: 2rem 4rem;
 
     .Nav-Bar-Contact {
-        background-color: var(--purple);
-        position: fixed;
-        top: 0;
-        left: 0;
-        width: 100%;
-        z-index: 10;
+    background-color: var(--purple);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
 
-        ul {
-            display: flex;
-            align-items: center;
-            gap: 3rem;
-            padding: 1.5rem 4rem;
-        }
+    ul {
+        display: flex;
+        align-items: center;
+        gap: 3rem;
+        padding: 1.5rem 4rem;
+    }
 
-        .Logo {
-            margin-right: auto;
-        }
+    .Logo {
+        margin-right: auto;
+    }
 
-        li {
-            list-style: none;
-            font-family: var(--font-italiana);
+    li {
+        list-style: none;
+        font-family: var(--font-italiana);
 
-            a {
-                text-decoration: none;
-                color: var(--beige);
-                font-size: 1.5rem;
-                transition: 0.5s;
+        .nav-link {
+            text-decoration: none;
+            display: block;
+            overflow: hidden;
+            padding-block: .3rem;
+            color: var(--beige);
+            font-weight: 600;
+            font-size: 1.5rem;
+            letter-spacing: 1.2px;
+            white-space: nowrap;
+            position: relative;
 
-                &:hover {
-                    color: var(--Pink);
+            span {
+                display: inline-block;
+                transition: transform .4s ease-in-out;
+            }
+
+            &::before {
+                content: "";
+                position: absolute;
+                right: 0;
+                bottom: 0;
+                left: 0;
+                height: 2px;
+                background: var(--Pink);
+                transform: scaleX(0);
+                transform-origin: right center;
+                transition: transform .3s ease-in-out;
+            }
+
+            &::after {
+                content: attr(data-replace);
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                display: flex;
+                align-items: center;
+                color: var(--Pink);
+                transform: translateX(200%);
+                transition: transform .4s ease-in-out;
+            }
+
+            &:hover,
+            &:focus-visible {
+
+                &:before {
+                    transform: scaleX(1);
+                    transform-origin: left center;
+                }
+
+                &:after {
+                    transform: translateX(0);
+                }
+
+                span {
+                    transform: translateX(-200%);
                 }
             }
         }
     }
+}
 
     .div-frontpage-contact {
         display: flex;
